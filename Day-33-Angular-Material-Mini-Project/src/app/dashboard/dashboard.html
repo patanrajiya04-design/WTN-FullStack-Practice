@@ -1,0 +1,28 @@
+<h1>Dashboard</h1>
+@if (store.loading()) { <mat-progress-bar mode="indeterminate" /> }
+@if (store.error()) { <p class="error-box" role="alert" data-testid="error">{{ store.error() }}</p> }
+
+<div class="cards">
+  <mat-card appearance="outlined">
+    <mat-card-header><mat-card-title>Total students</mat-card-title></mat-card-header>
+    <mat-card-content><p class="big" data-testid="total">{{ store.total() }}</p></mat-card-content>
+  </mat-card>
+  <mat-card appearance="outlined">
+    <mat-card-header><mat-card-title>Departments</mat-card-title></mat-card-header>
+    <mat-card-content><p class="big" data-testid="depts">{{ store.byDepartment().length }}</p></mat-card-content>
+  </mat-card>
+  <mat-card appearance="outlined" class="wide">
+    <mat-card-header><mat-card-title>Students per department</mat-card-title></mat-card-header>
+    <mat-card-content>
+      @for (d of store.byDepartment(); track d.department) {
+        <div class="bar-row">
+          <span class="label">{{ d.department }}</span>
+          <mat-progress-bar mode="determinate" [value]="width(d.count)" />
+          <span class="count">{{ d.count }}</span>
+        </div>
+      } @empty {
+        <p>No data yet.</p>
+      }
+    </mat-card-content>
+  </mat-card>
+</div>

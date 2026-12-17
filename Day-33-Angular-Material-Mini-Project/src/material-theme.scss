@@ -1,0 +1,15 @@
+// Exercise 1: the Angular Material theme (Material Design 3)
+@use '@angular/material' as mat;
+
+html {
+  color-scheme: light;
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: (plain-family: 'Helvetica Neue, Arial, sans-serif', brand-family: 'Helvetica Neue, Arial, sans-serif'),
+    density: 0,
+  ));
+}

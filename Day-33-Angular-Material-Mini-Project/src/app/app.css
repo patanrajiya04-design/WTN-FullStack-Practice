@@ -1,0 +1,12 @@
+.top {
+  --mat-toolbar-container-background-color: var(--mat-sys-primary);
+  --mat-toolbar-container-text-color: var(--mat-sys-on-primary);
+}
+.menu-btn { color: inherit; font-size: 22px; min-width: 44px; }
+.top { position: sticky; top: 0; z-index: 5; }
+.spacer { flex: 1 1 auto; }
+.small { font-size: 13px; opacity: 0.85; }
+.shell { height: calc(100vh - 64px); }
+.side { width: 210px; }
+.content { padding: 20px; }
+.active-link { font-weight: 700; }

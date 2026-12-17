@@ -1,0 +1,7 @@
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.wide { grid-column: 1 / -1; }
+.big { font-size: 40px; margin: 8px 0 0; font-weight: 700; }
+.bar-row { display: grid; grid-template-columns: 70px 1fr 30px; align-items: center; gap: 10px; margin: 10px 0; }
+.label { font-weight: 600; }
+.count { text-align: right; }
+.error-box { background: #fdecea; color: #7a1c14; padding: 10px 14px; border-radius: 6px; }

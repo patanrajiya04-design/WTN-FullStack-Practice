@@ -1,0 +1,46 @@
+<h1>Students</h1>
+@if (store.loading()) { <mat-progress-bar mode="indeterminate" /> }
+@if (store.error()) { <p class="error-box" role="alert" data-testid="error">{{ store.error() }}</p> }
+@if (store.message()) { <p class="ok-box" data-testid="message">{{ store.message() }}</p> }
+
+<div class="bar">
+  <mat-form-field appearance="outline" class="search">
+    <mat-label>Search</mat-label>
+    <input matInput (input)="applyFilter($event)" placeholder="name, department or email" />
+  </mat-form-field>
+  <span class="spacer"></span>
+  <button mat-flat-button (click)="openDialog()">Add student</button>
+</div>
+
+<div class="table-wrap">
+  <table mat-table [dataSource]="dataSource" matSort>
+    <ng-container matColumnDef="studentId">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>ID</th>
+      <td mat-cell *matCellDef="let s">{{ s.studentId }}</td>
+    </ng-container>
+    <ng-container matColumnDef="studentName">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Name</th>
+      <td mat-cell *matCellDef="let s">{{ s.studentName }}</td>
+    </ng-container>
+    <ng-container matColumnDef="department">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Department</th>
+      <td mat-cell *matCellDef="let s">{{ s.department }}</td>
+    </ng-container>
+    <ng-container matColumnDef="email">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Email</th>
+      <td mat-cell *matCellDef="let s">{{ s.email }}</td>
+    </ng-container>
+    <ng-container matColumnDef="actions">
+      <th mat-header-cell *matHeaderCellDef>Actions</th>
+      <td mat-cell *matCellDef="let s">
+        <button mat-button (click)="openDialog(s)">Edit</button>
+        <button mat-button class="delete-btn" (click)="store.remove(s)">Delete</button>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="columns"></tr>
+    <tr mat-row *matRowDef="let row; columns: columns"></tr>
+    <tr class="mat-row" *matNoDataRow><td class="mat-cell empty" [attr.colspan]="columns.length">No students found.</td></tr>
+  </table>
+  <mat-paginator [pageSize]="5" [pageSizeOptions]="[5, 10, 25]" showFirstLastButtons aria-label="Select page of students" />
+</div>

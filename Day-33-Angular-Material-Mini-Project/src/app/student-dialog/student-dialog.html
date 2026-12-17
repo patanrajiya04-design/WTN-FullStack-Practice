@@ -1,0 +1,28 @@
+<h2 mat-dialog-title>{{ data ? 'Edit student' : 'Add student' }}</h2>
+<mat-dialog-content>
+  <form [formGroup]="form" class="dialog-form" (ngSubmit)="save()">
+    <mat-form-field appearance="outline">
+      <mat-label>Name</mat-label>
+      <input matInput formControlName="studentName" />
+      @if (form.controls.studentName.hasError('required')) { <mat-error>Name is required</mat-error> }
+      @else if (form.controls.studentName.hasError('minlength')) { <mat-error>At least 3 letters</mat-error> }
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Department</mat-label>
+      <mat-select formControlName="department">
+        @for (d of departments; track d) { <mat-option [value]="d">{{ d }}</mat-option> }
+      </mat-select>
+      <mat-error>Choose a department</mat-error>
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Email</mat-label>
+      <input matInput formControlName="email" />
+      @if (form.controls.email.hasError('required')) { <mat-error>Email is required</mat-error> }
+      @else if (form.controls.email.hasError('email')) { <mat-error>Enter a valid email</mat-error> }
+    </mat-form-field>
+  </form>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close>Cancel</button>
+  <button mat-flat-button (click)="save()">Save</button>
+</mat-dialog-actions>

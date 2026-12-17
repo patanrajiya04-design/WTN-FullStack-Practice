@@ -1,0 +1,11 @@
+/* Day 33 uses Angular Material for the look (see material-theme.scss).
+   This file only holds the few page-level rules Material does not provide.
+   Design style of this day: minimalism with Material Design 3 (azure palette). */
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: #f9f9ff;
+  color: #1a1b21;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+h1 { font-weight: 700; margin: 0 0 16px; }
