@@ -23,6 +23,9 @@
 
 ---
 
+
+> **Please do not copy.** All rights reserved. This repository is one student's lab submission, published only for review. Copying it, or handing it in as your own work, is not allowed. See [LICENSE](LICENSE).
+
 ## Quick start
 
 > Every day is a **standalone project**. Open a folder, read its `README.md`, copy the commands. Nothing depends on another folder except the Capstone (which has its own guide).
