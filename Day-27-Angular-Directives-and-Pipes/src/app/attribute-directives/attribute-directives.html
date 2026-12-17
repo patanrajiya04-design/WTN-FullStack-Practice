@@ -1,0 +1,19 @@
+<section class="card">
+  <h2>3. Attribute directives: ngClass and ngStyle</h2>
+  <div class="row">
+    <label style="margin: 0"><input type="checkbox" style="width: auto" [(checked)]="highlight" (change)="highlight = !highlight" /> highlight pass and fail</label>
+    <button class="secondary" (click)="fontSize = fontSize + 2">Bigger text</button>
+    <button class="secondary" (click)="fontSize = 16">Reset</button>
+  </div>
+  <ul>
+    @for (s of students; track s.id) {
+      <li
+        [ngClass]="{ 'badge': highlight, 'pass': highlight && s.marks >= 40, 'fail': highlight && s.marks < 40 }"
+        [ngStyle]="{ 'font-size.px': fontSize, 'font-weight': s.marks >= 90 ? 'bold' : 'normal' }"
+        style="display: block; margin: 4px 0"
+      >
+        {{ s.name }} - {{ s.marks }}
+      </li>
+    }
+  </ul>
+</section>

@@ -1,0 +1,27 @@
+<section class="card">
+  <h2>1. Control flow: &#64;if, &#64;for, &#64;switch</h2>
+
+  <button (click)="toggle()">{{ showList ? 'Hide' : 'Show' }} the list</button>
+  @if (showList) {
+    <ul data-testid="cf-list">
+      @for (s of students; track s.id; let i = $index; let last = $last) {
+        <li>{{ i + 1 }}. {{ s.name }} ({{ s.department }}){{ last ? ' - last' : '' }}</li>
+      } @empty {
+        <li>No students</li>
+      }
+    </ul>
+  } @else {
+    <p class="notice info">The list is hidden.</p>
+  }
+
+  <p>
+    Grade <strong>{{ grade }}</strong>:
+    @switch (grade) {
+      @case ('A') { <span class="badge pass">Excellent</span> }
+      @case ('B') { <span class="badge">Good</span> }
+      @case ('C') { <span class="badge">Average</span> }
+      @default { <span class="badge fail">Needs improvement</span> }
+    }
+    <button class="secondary" (click)="cycleGrade()">Next grade</button>
+  </p>
+</section>

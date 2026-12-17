@@ -1,0 +1,21 @@
+<section class="card">
+  <h2>5. Student list with department filter</h2>
+  <label for="dept">Department</label>
+  <select id="dept" [(ngModel)]="selected">
+    @for (d of departments; track d) {
+      <option [value]="d">{{ d }}</option>
+    }
+  </select>
+  <p class="muted">{{ filtered.length }} of {{ students.length }} students</p>
+  <div class="grid">
+    @for (s of filtered; track s.id) {
+      <article class="card student-card">
+        <h3>{{ s.name }}</h3>
+        <p class="meta">{{ s.department }}</p>
+        <span class="badge" [class.pass]="s.marks >= 40" [class.fail]="s.marks < 40">{{ s.marks }}</span>
+      </article>
+    } @empty {
+      <p class="notice info">No students in this department.</p>
+    }
+  </div>
+</section>

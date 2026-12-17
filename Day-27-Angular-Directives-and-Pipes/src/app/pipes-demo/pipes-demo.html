@@ -1,0 +1,22 @@
+<section class="card">
+  <h2>4. Built-in pipes</h2>
+  <div style="overflow-x: auto">
+  <table>
+    <thead>
+      <tr><th>Name (uppercase)</th><th>Department (lowercase)</th><th>Joined (date)</th><th>Fee (currency)</th><th>Marks (decimal)</th></tr>
+    </thead>
+    <tbody>
+      @for (s of students; track s.id) {
+        <tr>
+          <td>{{ s.name | uppercase }}</td>
+          <td>{{ s.department | lowercase }}</td>
+          <td>{{ s.joined | date: 'dd MMM yyyy' }}</td>
+          <td>{{ s.fee | currency: 'INR' : 'symbol' : '1.2-2' }}</td>
+          <td>{{ s.marks | number: '3.1-1' }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+  </div>
+  <p>Class average: <strong data-testid="avg">{{ average | number: '1.2-2' }}</strong></p>
+</section>

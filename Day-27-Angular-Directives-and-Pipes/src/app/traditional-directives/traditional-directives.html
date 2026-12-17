@@ -1,0 +1,18 @@
+<section class="card">
+  <h2>2. Traditional directives: *ngIf, *ngFor, *ngSwitch</h2>
+  <button class="secondary" (click)="show = !show">Toggle (*ngIf)</button>
+  <ul *ngIf="show; else hidden" data-testid="old-list">
+    <li *ngFor="let s of students; let i = index; trackBy: trackById">{{ i + 1 }}. {{ s.name }}</li>
+  </ul>
+  <ng-template #hidden><p class="notice info">Hidden by *ngIf</p></ng-template>
+
+  <p>
+    Department <strong>{{ department }}</strong>:
+    <span [ngSwitch]="department">
+      <span *ngSwitchCase="'CSE'">Computer Science block</span>
+      <span *ngSwitchCase="'ECE'">Electronics block</span>
+      <span *ngSwitchDefault>Another block</span>
+    </span>
+    <button class="secondary" (click)="next()">Next department</button>
+  </p>
+</section>
