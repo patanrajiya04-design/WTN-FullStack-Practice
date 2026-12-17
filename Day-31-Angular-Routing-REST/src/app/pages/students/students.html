@@ -1,0 +1,35 @@
+<section class="card">
+  <h2>Students (from MySQL)</h2>
+
+  @if (loading()) {
+    <p class="notice info" data-testid="loading">Loading students...</p>
+  }
+  @if (error()) {
+    <p class="notice error" role="alert" data-testid="error">{{ error() }}</p>
+    <button (click)="load()">Try again</button>
+  }
+  @if (message()) {
+    <p class="notice ok" data-testid="message">{{ message() }}</p>
+  }
+
+  @if (!loading() && !error()) {
+    @if (students().length === 0) {
+      <p class="muted">No students yet. <a routerLink="/add-student">Add the first one.</a></p>
+    } @else {
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Department</th><th>Email</th><th>Actions</th></tr></thead>
+        <tbody>
+          @for (s of students(); track s.studentId) {
+            <tr>
+              <td>{{ s.studentId }}</td>
+              <td><a [routerLink]="['/students', s.studentId]">{{ s.studentName }}</a></td>
+              <td>{{ s.department }}</td>
+              <td>{{ s.email }}</td>
+              <td><button class="danger" (click)="remove(s)">Delete</button></td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    }
+  }
+</section>

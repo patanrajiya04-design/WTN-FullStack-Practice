@@ -1,0 +1,14 @@
+<section class="card">
+  <h2>Add student</h2>
+  @if (error()) { <p class="notice error" role="alert" data-testid="error">{{ error() }}</p> }
+  <label for="studentName">Name</label>
+  <input id="studentName" [(ngModel)]="studentName" name="studentName" />
+  <label for="department">Department</label>
+  <select id="department" [(ngModel)]="department" name="department">
+    <option>CSE</option><option>ECE</option><option>IT</option><option>MECH</option>
+  </select>
+  <label for="email">Email</label>
+  <input id="email" [(ngModel)]="email" name="email" />
+  <p><button (click)="save()" [disabled]="saving()">{{ saving() ? 'Saving...' : 'Save student' }}</button></p>
+  <p class="muted">Full validation is added in Day 32 (Angular Forms). Here the server validates and its message is shown above.</p>
+</section>

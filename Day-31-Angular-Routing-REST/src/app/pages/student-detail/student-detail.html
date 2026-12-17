@@ -1,0 +1,14 @@
+<section class="card">
+  <h2>Student details</h2>
+  @if (loading()) { <p class="notice info">Loading...</p> }
+  @if (error()) { <p class="notice error" role="alert" data-testid="error">{{ error() }}</p> }
+  @if (student(); as s) {
+    <dl data-testid="detail">
+      <dt>ID</dt><dd>{{ s.studentId }}</dd>
+      <dt>Name</dt><dd>{{ s.studentName }}</dd>
+      <dt>Department</dt><dd>{{ s.department }}</dd>
+      <dt>Email</dt><dd>{{ s.email }}</dd>
+    </dl>
+  }
+  <a routerLink="/students">Back to the list</a>
+</section>
