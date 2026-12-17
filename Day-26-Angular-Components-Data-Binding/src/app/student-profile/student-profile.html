@@ -1,0 +1,19 @@
+<section class="card" aria-label="Student profile">
+  <h2>Student profile</h2>
+  <div class="row" style="align-items: flex-start; gap: 20px">
+    <div class="big" style="width: 86px; height: 86px; display: grid; place-items: center; border-radius: 50%; background: var(--brand2); font-size: 30px">
+      {{ initials }}
+    </div>
+    <div>
+      <h3 style="margin: 0">{{ profile.name }}</h3>
+      <p class="muted" style="margin: 4px 0">{{ profile.department }}</p>
+      <p style="margin: 4px 0">Student ID {{ profile.id }} | Semester {{ profile.semester }}</p>
+      <p style="margin: 4px 0"><a [href]="'mailto:' + profile.email">{{ profile.email }}</a></p>
+      <p style="margin: 8px 0">
+        @for (skill of profile.skills; track skill) {
+          <span class="badge" style="margin-right: 6px">{{ skill }}</span>
+        }
+      </p>
+    </div>
+  </div>
+</section>

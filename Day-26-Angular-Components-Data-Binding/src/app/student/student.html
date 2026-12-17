@@ -1,0 +1,29 @@
+<section class="card">
+  <h2>Student component and data binding</h2>
+
+  <h3>1. Interpolation: double curly brackets show a value</h3>
+  <p>Name: <strong>{{ studentName }}</strong> | Department: {{ department }} | Marks: {{ marks }}</p>
+  <p>Calculated in the template: marks out of 200 = <strong>{{ marks * 2 }}</strong>, result = <strong>{{ result }}</strong></p>
+
+  <h3>2. Property binding: [property]="value" sets an HTML property from the class</h3>
+  <p>
+    <img [src]="photoUrl" [alt]="studentName" width="24" height="24" />
+    <button class="secondary" [disabled]="isLocked">Edit marks (disabled while locked)</button>
+    <span class="badge" [class.pass]="result === 'Pass'" [class.fail]="result === 'Fail'">{{ result }}</span>
+  </p>
+
+  <h3>3. Event binding: (event)="method()" runs code when something happens</h3>
+  <div class="row">
+    <button (click)="addMark()">Add 1 mark</button>
+    <button class="secondary" (click)="toggleLock()">{{ isLocked ? 'Unlock' : 'Lock' }}</button>
+    <span class="muted">clicked {{ clicks }} times</span>
+  </div>
+  <label for="typing">Type here (the input event):</label>
+  <input id="typing" (input)="onTyping($event)" placeholder="type something" />
+  <p class="muted">Last text received: {{ lastEvent }}</p>
+
+  <h3>4. Two-way binding: [(ngModel)] keeps the field and the property equal both ways</h3>
+  <label for="name">Student name</label>
+  <input id="name" [(ngModel)]="studentName" name="name" />
+  <p>The class property now says: <strong>{{ studentName }}</strong></p>
+</section>
