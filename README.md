@@ -26,7 +26,7 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 10 | [Day-10-Spring-Cloud-Gateway](Day-10-Spring-Cloud-Gateway) | API Gateway | Done |
 | 11 | [Day-11-Resilience4J-Circuit-Breaker](Day-11-Resilience4J-Circuit-Breaker) | Circuit breaker | Done |
 | 12 | [Day-12-Kafka-Event-Driven](Day-12-Kafka-Event-Driven) | Kafka | Done |
-| 13 | Day-13-GenAI-Evaluation | GenAI and backend evaluation | Planned |
+| 13 | [Day-13-GenAI-and-Backend-Evaluation](Day-13-GenAI-and-Backend-Evaluation) | GenAI and backend mini-project | Done |
 | 14-22 | React days | Components to API integration | Planned |
 | 24-33 | TypeScript and Angular days | TypeScript to Angular Material | Planned |
 | Capstone | Capstone-Project | Full-stack microservices app with JWT | Planned |
