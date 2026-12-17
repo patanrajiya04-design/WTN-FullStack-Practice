@@ -1,0 +1,38 @@
+# WTN Full Stack Practice
+
+**Wipro TalentNext day-wise hands-on lab: Spring Boot, React, TypeScript, Angular and a full-stack capstone, built around one Student Management System.**
+
+![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F)
+![MySQL](https://img.shields.io/badge/MySQL-8-4479A1)
+![React](https://img.shields.io/badge/React-Vite-61DAFB)
+![Angular](https://img.shields.io/badge/Angular-TypeScript-DD0031)
+
+Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/` and a `README.md` that explains the concepts and gives copy-paste steps to run it.
+
+## Progress
+
+| Day | Folder | Topic | Status |
+|---|---|---|---|
+| 01 | [Day-01-Spring-REST](Day-01-Spring-REST) | Spring REST API fundamentals | Done |
+| 02 | Day-02-Spring-Data-JPA | JPA and MySQL | Planned |
+| 03 | Day-03-JPA-Advanced | Pagination, relationships, JPQL | Planned |
+| 04 | Day-04-Exception-Handling | Exceptions and validation | Planned |
+| 05 | Day-05-Spring-Testing | JUnit, Mockito, MockMvc | Planned |
+| 06 | Day-06-OpenAPI | Swagger documentation | Planned |
+| 07-13 | Microservices days | Eureka, Gateway, Resilience4J, Kafka, GenAI | Planned |
+| 14-22 | React days | Components to API integration | Planned |
+| 24-33 | TypeScript and Angular days | TypeScript to Angular Material | Planned |
+| Capstone | Capstone-Project | Full-stack microservices app with JWT | Planned |
+
+## Tools you need (install once)
+
+| Tool | Version | Used for |
+|---|---|---|
+| JDK | 17+ | All Spring Boot days |
+| MySQL Server + Workbench | 8.x | Day 02 onwards |
+| Postman | any | Testing APIs |
+| Node.js | 20+ | React and Angular days |
+| Git | any | Getting the code |
+
+Every Spring project includes the Maven wrapper (`mvnw`, `mvnw.cmd`), so Maven itself is not needed. Open the README inside a day's folder for exact steps.
