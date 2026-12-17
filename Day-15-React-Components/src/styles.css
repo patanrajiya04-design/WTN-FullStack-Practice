@@ -1,0 +1,35 @@
+
+:root{--bg:#ffffff;--card:#ffffff;--ink:#000000;--muted:#555555;--brand:#e30613;--brand2:#f2f2f2;--ok:#16a34a;--bad:#dc2626;--line:#000000}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#ffffff;color:#000000;line-height:1.5}
+.app{max-width:980px;margin:0 auto;padding:0 20px 40px}
+header.site{background:#ffffff;color:#000000;padding:24px 22px;border-radius:0;margin-bottom:24px;}
+header.site h1{margin:0;font-size:26px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;}header.site p{margin:4px 0 0;color:#e30613;font-size:14px}
+nav.menu{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+nav.menu a{color:#000000;text-decoration:none;padding:6px 14px;border-radius:0;font-size:14px;border:1px solid transparent}
+nav.menu a:hover{border-color:#000000}nav.menu a.active{background:#e30613;color:#fff;font-weight:700}
+footer.site{margin-top:32px;text-align:center;color:#555555;font-size:13px}
+.card{background:#ffffff;border:0;border-radius:0;padding:18px;box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.student-card h3{margin:0 0 6px;font-size:17px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.student-card .meta{color:#555555;font-size:14px}
+.badge{display:inline-block;padding:2px 10px;border-radius:0;font-size:12px;font-weight:700;background:#000000;color:#ffffff;}
+.badge.pass{background:#bbf7d0;color:#14532d}.badge.fail{background:#fecaca;color:#7f1d1d}
+h2{margin:26px 0 12px;font-size:21px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;}h2:first-child{margin-top:0}
+button,.btn{background:#e30613;color:#fff;border:0;border-radius:0;padding:9px 16px;font-size:14px;cursor:pointer;font-family:inherit;box-shadow:none;}
+button:hover{filter:brightness(1.07)}button.secondary{background:#f2f2f2;color:#000000}button.danger{background:#dc2626;color:#fff}
+button:disabled{opacity:.45;cursor:not-allowed}
+input,select{padding:9px 12px;border:1px solid #000000;border-radius:0;font-size:14px;font-family:inherit;width:100%;background:#ffffff;color:#000000}
+input[type=radio]{width:auto}
+input:focus,select:focus{outline:3px solid #e30613;outline-offset:1px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.error{color:#dc2626;font-size:13px;margin-top:4px;font-weight:600}.ok{color:#16a34a}
+.notice{padding:10px 14px;border-radius:0;margin:12px 0;font-size:14px;}
+.notice.error{background:#fee2e2;color:#7f1d1d}.notice.info{background:#f2f2f2;color:#000000}.notice.success{background:#dcfce7;color:#14532d}
+table{width:100%;border-collapse:collapse;background:#ffffff;border-radius:0;overflow:hidden;border:1px solid #000000;}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #000000;font-size:14px}th{background:#000000;color:#ffffff;}
+pre.log{background:#000000;color:#ffffff;padding:12px;border-radius:0;font-size:13px;min-height:60px;white-space:pre-wrap}
+.muted{color:#555555}.big{font-size:42px;font-weight:800;margin:4px 0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.fade{animation:fade .35s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+code{background:#f2f2f2;padding:1px 6px;border-radius:4px}
+header.site{border-top:12px solid #e30613;padding-top:16px}header.site h1{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}.card{border-top:3px solid #000;border-radius:0;box-shadow:none;padding:14px 0 0;background:transparent}.card h2{font-size:30px;font-weight:900;letter-spacing:-.02em}h2{font-weight:900;letter-spacing:-.02em}button.secondary{background:#000;color:#fff}nav.menu a{color:#000}nav.menu a.active{background:#e30613;color:#fff}pre.log{background:#000}
