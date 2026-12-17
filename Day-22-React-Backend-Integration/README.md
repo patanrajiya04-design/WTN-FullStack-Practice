@@ -141,7 +141,7 @@ Each step has a screenshot above. In MySQL Workbench you can show the same data:
 | **Loading, error, success state** | The three states every data screen should handle. |
 | **Mocking `fetch`** | In tests we replace the network with a fake so tests run without a backend. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **How does React talk to Spring Boot?** With HTTP requests (`fetch`) to the REST endpoints. React sends JSON and receives JSON.
 

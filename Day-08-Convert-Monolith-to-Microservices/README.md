@@ -20,7 +20,7 @@
 5. [Show the data in MySQL](#show-the-data-in-mysql)
 6. [The problem we must solve next](#the-problem-we-must-solve-next)
 7. [Project layout](#project-layout)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -186,7 +186,7 @@ Day-08-Convert-Monolith-to-Microservices/
 
 Inside every service: `model/` (entity), `repository/`, `service/`, `controller/`, `exception/` (custom exceptions and global handler), `config/` (Swagger), `DataLoader.java` (sample data).
 
-## Questions your teacher may ask
+## Revision questions
 
 **Why did we create a separate database for each service?** So a service owns its data, can change its tables freely, and can be deployed alone. If two services shared a database they would be coupled again.
 

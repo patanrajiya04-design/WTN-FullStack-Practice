@@ -19,7 +19,7 @@
 4. [Expected test results](#expected-test-results)
 5. [Test files explained](#test-files-explained)
 6. [Concepts explained simply](#concepts-explained-simply)
-7. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+7. [Revision questions](#revision-questions)
 
 ---
 
@@ -144,7 +144,7 @@ This day is about tests, so the proof is the test report. Run `./mvnw test` on y
 | **`@Transactional` on a test** | Undoes every change after each test. |
 | **H2** | A small in-memory database used only for tests. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the difference between `@Mock` and `@MockitoBean`?** `@Mock` is plain Mockito (no Spring). `@MockitoBean` adds the mock into the Spring application context, replacing the real bean.
 

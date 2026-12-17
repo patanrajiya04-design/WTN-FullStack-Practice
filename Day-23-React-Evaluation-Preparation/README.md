@@ -73,5 +73,5 @@ Every project can be started with `npm install` and `npm run dev`, and checked w
 | Implementation | 4 | each day's `src/` |
 | Execution | 2 | run it live (`npm run dev`) |
 | Screenshots | 1 | each day's `screenshots/` (add your own after running the apps) |
-| Understanding and explanation | 2 | the "Questions your teacher may ask" sections |
+| Understanding and explanation | 2 | the "Revision questions" sections |
 | GitHub | 1 | commits and README |

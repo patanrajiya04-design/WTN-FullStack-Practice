@@ -21,7 +21,7 @@
 5. [Exercise 4: AI code review of a service class](#exercise-4-ai-code-review-of-a-service-class)
 6. [Exercise 5: Backend mini project](#exercise-5-backend-mini-project)
 7. [How to repeat these steps on your computer](#how-to-repeat-these-steps-on-your-computer)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -220,7 +220,7 @@ The mini project **is the Day 12 system**. Everything the lab asks for exists an
 4. Reproduce the exception: in `student-service` `application.properties` type a wrong password, start the app, read the stack trace from the bottom, then put the correct password back.
 5. **Take your own screenshots** of the terminal output and of Workbench and save them in [`screenshots/`](screenshots).
 
-## Questions your teacher may ask
+## Revision questions
 
 **How did you use GenAI in this project?** To suggest test cases, explain an error, write SQL and review code. Every result was checked: tests were run, SQL was run on real data and compared with hand calculation, and the review points were compared with the code.
 

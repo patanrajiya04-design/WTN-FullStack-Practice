@@ -18,7 +18,7 @@
   <a href="#7-screenshots">Screenshots</a> ·
   <a href="#8-how-the-security-works">Security</a> ·
   <a href="#12-tests">Tests</a> ·
-  <a href="#16-questions-your-teacher-may-ask">Teacher Q&amp;A</a>
+  <a href="#16-revision-questions">Revision Q&amp;A</a>
 </p>
 
 > **In one minute:** start MySQL and Docker, run `bash scripts/start-all.sh`, then `cd frontend && npm install && npm run dev`, open http://localhost:5173 and sign in as `admin` / `admin123`.
@@ -49,7 +49,7 @@ It joins everything from Day 1 to Day 33 into one system.
 13. [Real outputs from my run](#13-real-outputs-from-my-run)
 14. [Show the data in MySQL](#14-show-the-data-in-mysql)
 15. [Mapping to the lab exercises](#15-mapping-to-the-lab-exercises)
-16. [Questions your teacher may ask](#16-questions-your-teacher-may-ask)
+16. [Revision questions](#16-revision-questions)
 17. [Troubleshooting](#17-troubleshooting)
 18. [Project structure](#18-project-structure)
 19. [Notes on how this was built](#19-notes-on-how-this-was-built)
@@ -331,7 +331,7 @@ Notice that `password_hash` is a long BCrypt string - the real password is not s
 | Kafka and advanced features | `marks-events` / `student-events`, notifications, circuit breaker (section 10) |
 | Testing, debugging and GenAI | Section 12, `documentation/Capstone.postman_collection.json`, Day-13 evaluation of AI answers |
 
-## 16. Questions your teacher may ask
+## 16. Revision questions
 
 <details>
 <summary><b>Open the questions and answers</b></summary>

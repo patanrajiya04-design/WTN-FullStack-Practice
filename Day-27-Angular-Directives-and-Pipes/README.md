@@ -115,7 +115,7 @@ get filtered() {
 ```
 Choosing `CSE` shows `2 of 5 students` (Rajiya and Sneha); the test checks exactly that.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is a directive?** A class that adds behaviour to an element in a template. Components are directives with a template. The other two kinds are structural and attribute directives.
 

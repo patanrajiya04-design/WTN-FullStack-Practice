@@ -27,7 +27,7 @@ spring.datasource.password=YOUR_PASSWORD_HERE
 ```
 The database `studentdb` is created automatically by the app, so you do not have to create it.
 
-## 4. Show the data to your teacher
+## 4. Show the data at the evaluation
 In Workbench open a new query tab (**File > New Query Tab**) and run:
 ```sql
 USE studentdb;

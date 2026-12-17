@@ -99,7 +99,7 @@ flowchart TD
 | **Lifting state up** | The parent owns the shared data (`selected`) and passes it to children. |
 | **Conditional rendering** | Showing different JSX depending on a condition (`if (!student) return ...`). |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is component composition?** Building a UI from small components placed inside bigger ones, like StudentCard inside StudentList.
 

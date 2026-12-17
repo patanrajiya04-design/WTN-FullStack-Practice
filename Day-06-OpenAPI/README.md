@@ -20,7 +20,7 @@
 5. [Screenshots](#screenshots)
 6. [Project layout](#project-layout)
 7. [Concepts explained simply](#concepts-explained-simply)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -125,7 +125,7 @@ Day-06-OpenAPI/
 | **`@ApiResponse`** | Documents one response code (200, 404, 409...) and what it means. |
 | **`@Schema`** | Describes a model class or a field: description, example, allowed range. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the difference between Swagger and OpenAPI?** OpenAPI is the specification (the standard). Swagger is the set of tools around it, such as Swagger UI.
 

@@ -20,7 +20,7 @@
 5. [Exercise 4: monolith vs microservices](#exercise-4-monolith-vs-microservices)
 6. [How to run it (step by step)](#how-to-run-it-step-by-step)
 7. [Show the data in MySQL](#show-the-data-in-mysql)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -185,7 +185,7 @@ Captured from the running application in a browser (the browser's own JSON view 
 
 > **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is a monolithic application?** An application built and deployed as a single unit, usually with one codebase and one database.
 

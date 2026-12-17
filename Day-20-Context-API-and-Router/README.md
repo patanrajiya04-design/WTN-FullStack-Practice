@@ -113,7 +113,7 @@ The project has **two contexts**: `StudentContext` (the data) and `AuthContext` 
 | **`useNavigate`, `<Navigate>`** | Change the page from code / from JSX. |
 | **`localStorage`** | Small storage in the browser that survives a refresh. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the Context API and why use it?** A built-in React feature to share data (like the logged-in user or theme) with many components without passing props through every level (prop drilling).
 

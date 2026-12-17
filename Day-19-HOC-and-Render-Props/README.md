@@ -110,7 +110,7 @@ Today most of this is written as **custom hooks** (for example `useLog()` in thi
 | **Props pass-through** | `{...props}` forwards everything to the wrapped component. |
 | **`displayName`** | The name shown in React DevTools; we set it to `withLogger(StudentList)`. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is a Higher Order Component?** A function that accepts a component and returns an enhanced component, used to share behaviour between components.
 

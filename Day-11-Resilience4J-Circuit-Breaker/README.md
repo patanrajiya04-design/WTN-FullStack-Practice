@@ -21,7 +21,7 @@
 6. [Simulate the failure and watch the states (real output)](#simulate-the-failure-and-watch-the-states-real-output)
 7. [Show the data in MySQL](#show-the-data-in-mysql)
 8. [Concepts explained simply](#concepts-explained-simply)
-9. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+9. [Revision questions](#revision-questions)
 
 ---
 
@@ -189,7 +189,7 @@ While course-service is stopped, students still list normally, but their course 
 | **Sliding window** | The most recent calls that are counted (the last 5). |
 | **AOP** | The Spring mechanism that wraps our method so `@CircuitBreaker` can run before and after it. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **Why do we need a circuit breaker?** Without it, every request waits for the broken service until it times out, threads pile up, and the failure spreads to healthy services.
 

@@ -100,7 +100,7 @@ Reusable card used five times:
 * `$event` in `(selected)="onStudentSelected($event)"` is the value given to `emit(...)`.
 * Changing `featured` in the parent (the first button) immediately changes what the child shows, because an `@Input` is re-read on every change.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is `@Input`?** A decorator that lets a parent pass a value into a child component through a property binding `[name]="value"`.
 

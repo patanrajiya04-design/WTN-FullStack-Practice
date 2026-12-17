@@ -96,7 +96,7 @@ Rule used: a student **passes only if every subject is at least 35** (so one ver
 | **Controlled input** | An input whose value comes from state (`value={...}` with `onChange`). |
 | **Re-render** | React calls the component function again after state changed. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the difference between props and state?** Props are passed from the parent and cannot be changed by the receiver. State is owned by the component and changes with its setter function.
 

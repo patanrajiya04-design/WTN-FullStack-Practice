@@ -19,7 +19,7 @@
 6. [Exercise 5: interfaces](#exercise-5-interfaces)
 7. [Exercise 6: array of Student objects](#exercise-6-array-of-student-objects)
 8. [What the compiler catches](#what-the-compiler-catches)
-9. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+9. [Revision questions](#revision-questions)
 
 ## Lab exercises covered
 
@@ -196,7 +196,7 @@ In plain JavaScript all three would silently run and give wrong results or fail 
 | **Interface** | A contract that lists the properties and methods an object must have. |
 | **Abstract class** | A class that cannot be created directly; it forces children to implement some methods. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is TypeScript and why do we use it?** A superset of JavaScript with static types. It finds errors while we write code, gives better editor help, and Angular is built with it.
 

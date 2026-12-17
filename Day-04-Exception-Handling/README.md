@@ -19,7 +19,7 @@
 4. [Error responses (real output)](#error-responses-real-output)
 5. [Project layout](#project-layout)
 6. [Concepts explained simply](#concepts-explained-simply)
-7. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+7. [Revision questions](#revision-questions)
 
 ---
 
@@ -173,7 +173,7 @@ Day-04-Exception-Handling/
 | **`@Valid`** | Switches validation on for a request body. If it fails, Spring throws `MethodArgumentNotValidException`. |
 | **HTTP 409 Conflict** | The request is fine but clashes with existing data (duplicate email). |
 
-## Questions your teacher may ask
+## Revision questions
 
 **Why use `@ControllerAdvice`?** It keeps error handling in one place. Without it every controller method would need its own `try/catch`.
 

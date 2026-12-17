@@ -124,7 +124,7 @@ Checked in the browser against the Day 10 microservices and MySQL:
 
 > **Fixed while testing:** the first version showed the text "m" instead of a menu icon (the icon font is not installed offline), the toolbar had no colour, and the shared theme CSS clashed with Material inputs and buttons. The icon is now a plain character, the toolbar colour comes from the theme, and this day uses its own small stylesheet.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is Angular Material?** The official Material Design component library for Angular: ready-made, accessible components.
 

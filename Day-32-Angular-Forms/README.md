@@ -117,7 +117,7 @@ Checked in the browser against the Day 10 microservices and MySQL:
 | Valid Kiran Rao, MECH, phone 9876543210, semester 4 | *Saved Kiran Rao with id 5*, the form resets |
 | `select * from studentdb.students` in MySQL | five rows, the last is Kiran Rao |
 
-## Questions your teacher may ask
+## Revision questions
 
 **Template-driven vs reactive forms?** Template-driven keeps the rules in the HTML and is quick for small forms. Reactive keeps them in TypeScript, which is easier to test and to build dynamically.
 

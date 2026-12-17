@@ -22,7 +22,7 @@
 6. [Show the data in MySQL](#show-the-data-in-mysql)
 7. [Project layout](#project-layout)
 8. [Concepts explained simply](#concepts-explained-simply)
-9. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+9. [Revision questions](#revision-questions)
 
 ---
 
@@ -208,7 +208,7 @@ Day-09-Eureka-and-Feign/
 | **Spring Cloud LoadBalancer** | Chooses one of several running copies of a service for each call (round robin). |
 | **DTO** | A small class (here a Java `record`) that describes the JSON another service returns. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **Why do we need a discovery server?** Service addresses change (new ports, new machines, several copies). Eureka lets services find each other by name instead of a fixed address.
 

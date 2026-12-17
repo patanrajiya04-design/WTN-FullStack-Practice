@@ -121,7 +121,7 @@ So **mount, unmount, mount** is **not a bug**. It does not happen in the product
 | **Dependency array** | The list at the end of `useEffect`. `[]` = once, `[count]` = when count changes, none = after every render. |
 | **Cleanup function** | The function returned from an effect. It runs before the next effect and on unmount. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the difference between `onChange` in React and in plain HTML?** React `onChange` fires on every key press (like the HTML `input` event), not only when the field loses focus.
 

@@ -21,7 +21,7 @@
 6. [Direct access vs gateway access](#direct-access-vs-gateway-access)
 7. [Show the data in MySQL](#show-the-data-in-mysql)
 8. [Concepts explained simply](#concepts-explained-simply)
-9. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+9. [Revision questions](#revision-questions)
 
 ---
 
@@ -167,7 +167,7 @@ Create a student with `POST http://localhost:8080/api/students` and run `SELECT 
 | **`lb://name`** | "Use Eureka and load balancing to find `name`". |
 | **CORS** | Browser rule that decides which websites may call an API. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **Why use an API gateway?** One address for clients, and a single place for security, CORS, logging and rate limiting.
 

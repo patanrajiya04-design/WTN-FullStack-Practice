@@ -22,7 +22,7 @@
 5. [Test with Postman](#test-with-postman)
 6. [Project layout](#project-layout)
 7. [Concepts explained simply](#concepts-explained-simply)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -191,7 +191,7 @@ Day-01-Spring-REST/
 | **POJO** | A "plain old Java object": private fields plus getters and setters. |
 | **Jackson** | The library Spring uses to convert Java objects to JSON and back. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is a REST API?** A web service that exposes resources through URLs and uses HTTP methods to work on them, usually returning JSON.
 

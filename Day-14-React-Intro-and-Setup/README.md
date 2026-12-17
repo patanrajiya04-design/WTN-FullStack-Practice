@@ -127,7 +127,7 @@ function Welcome({ student }) {
 | **Props** | The input of a component, like the parameters of a function. |
 | **Virtual DOM** | React keeps a light copy of the page in memory and updates only what changed. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is React?** A JavaScript library from Facebook (Meta) for building user interfaces with reusable components.
 

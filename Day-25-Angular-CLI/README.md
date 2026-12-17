@@ -152,7 +152,7 @@ Day-25-Angular-CLI/
 | `ng build` | create the production files in `dist/` |
 | `ng version` | show the CLI and Angular versions |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is Angular?** A framework by Google to build single-page applications with TypeScript. It brings routing, forms, HTTP, dependency injection and testing in one package.
 

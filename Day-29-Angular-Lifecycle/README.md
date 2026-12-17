@@ -118,7 +118,7 @@ export class StudentView implements OnChanges, OnInit, DoCheck, AfterContentInit
 ```
 `implements OnInit` and the other interfaces are optional but make the compiler check the method names.
 
-## Questions your teacher may ask
+## Revision questions
 
 **Name the lifecycle hooks in order.** constructor, ngOnChanges, ngOnInit, ngDoCheck, ngAfterContentInit, ngAfterContentChecked, ngAfterViewInit, ngAfterViewChecked, ngOnDestroy.
 

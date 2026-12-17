@@ -20,7 +20,7 @@
 5. [API reference](#api-reference)
 6. [Project layout](#project-layout)
 7. [Concepts explained simply](#concepts-explained-simply)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -166,7 +166,7 @@ Day-02-Spring-Data-JPA/
 | **`ddl-auto=update`** | Hibernate creates or alters the table to match the entity, and keeps old data. |
 | **Service layer** | Holds the logic, so the controller only deals with HTTP. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the difference between `save()` for a new and an existing student?** If the id is null (or not found) JPA runs an `INSERT`; if the row exists it runs an `UPDATE`.
 

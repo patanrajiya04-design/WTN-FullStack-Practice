@@ -101,7 +101,7 @@ Errors are thrown as `Error` and the components show them (for example *Name is 
 
 Next step (Day 31): the same five methods will call the Spring Boot API with `HttpClient` instead of a local list.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is a service?** A class that holds logic or data shared by several components, for example data access.
 

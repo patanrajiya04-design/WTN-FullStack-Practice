@@ -20,7 +20,7 @@
 5. [API reference](#api-reference)
 6. [Project layout](#project-layout)
 7. [Concepts explained simply](#concepts-explained-simply)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -214,7 +214,7 @@ Day-03-JPA-Advanced/
 | **`@JsonIgnore`** | Stops an endless JSON loop (student, department, students, student, ...). |
 | **JPQL** | SQL-like language written against Java classes (`Student s`) instead of tables. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is the difference between JPQL and SQL?** JPQL uses entity class and field names and is database independent. SQL uses table and column names.
 

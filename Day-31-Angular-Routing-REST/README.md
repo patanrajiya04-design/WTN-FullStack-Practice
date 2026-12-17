@@ -131,7 +131,7 @@ Checked in the browser against the Day 10 microservices and MySQL:
 
 > **Found while testing live:** the API names the key `studentId` (not `id`), and the gateway answers 403 to browsers that send an `Origin` header from another port. The dev proxy in [`proxy.conf.js`](proxy.conf.js) therefore removes that header; production would configure CORS on the gateway.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is routing?** Showing different components for different addresses without reloading the page (a single-page application).
 

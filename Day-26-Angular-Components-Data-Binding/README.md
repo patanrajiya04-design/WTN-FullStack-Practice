@@ -118,7 +118,7 @@ export class Student {
 * `$event` is the browser event object: `(event.target as HTMLInputElement).value` reads what was typed.
 * The 5 tests click buttons, type into inputs and check the screen, so they prove each binding works.
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is data binding?** The connection between the component class and the template, so the screen and the data stay in step.
 

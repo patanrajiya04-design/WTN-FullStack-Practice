@@ -176,7 +176,7 @@ How it works: `http.createServer((req, res) => { ... })` is called for every req
 | **Buffer / Stream** | Raw bytes in memory / data processed piece by piece. |
 | **`http` module** | The built-in tool to create a web server. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is nested routing?** Routes placed inside other routes. The parent component stays and the child is drawn in its `<Outlet />`.
 

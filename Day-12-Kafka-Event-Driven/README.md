@@ -20,7 +20,7 @@
 5. [Show the data in MySQL](#show-the-data-in-mysql)
 6. [The code](#the-code)
 7. [Concepts explained simply](#concepts-explained-simply)
-8. [Questions your teacher may ask](#questions-your-teacher-may-ask)
+8. [Revision questions](#revision-questions)
 
 ---
 
@@ -183,7 +183,7 @@ public void onStudentEvent(String message) { ... save a RegisteredStudent ... }
 | **Offset** | The position of a message in a partition. A consumer remembers how far it has read. |
 | **Asynchronous** | The sender does not wait for the receiver. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **Why Kafka and not another Feign call?** Feign makes student-service depend on marks-service being up and fast. With Kafka the services are decoupled in time: the sender finishes at once and the receiver catches up later.
 

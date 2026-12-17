@@ -102,7 +102,7 @@ The roll number format is our own rule for this exercise. A real college would u
 | **Composable component** | A small component (`FormField`) reused inside bigger ones. |
 | **Regular expression** | A pattern used to check text, like the roll number or email format. |
 
-## Questions your teacher may ask
+## Revision questions
 
 **What is a controlled component?** A form element whose value is controlled by React state. Each change updates the state and the state is shown back in the input.
 
