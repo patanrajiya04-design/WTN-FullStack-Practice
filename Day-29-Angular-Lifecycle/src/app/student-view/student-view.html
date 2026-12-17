@@ -1,0 +1,7 @@
+<div class="card" style="margin-top: 12px">
+  <h3 style="margin-top: 0">Child component: {{ student.name }}</h3>
+  <p class="meta">{{ student.department }} - marks {{ student.marks }}</p>
+  <p><ng-content /></p>
+  <p class="muted">Running timer (stopped by ngOnDestroy): <strong data-testid="seconds">{{ seconds }}</strong> s</p>
+  <p class="muted">Records loaded in ngOnInit: {{ records.length }}</p>
+</div>

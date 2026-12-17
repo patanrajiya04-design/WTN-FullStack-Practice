@@ -1,0 +1,15 @@
+<section class="card">
+  <h2>Control panel</h2>
+  <div class="row">
+    <button (click)="toggle()">{{ visible ? 'Destroy the child (ngOnDestroy)' : 'Create the child again' }}</button>
+    <button class="secondary" (click)="addMark()">Change the input (ngOnChanges)</button>
+    <button class="secondary" (click)="clearLog()">Clear the log</button>
+  </div>
+  @if (visible) {
+    <app-student-view [student]="student">
+      <em>(projected content: this text is passed in by the parent)</em>
+    </app-student-view>
+  } @else {
+    <p class="notice info">The child component does not exist now.</p>
+  }
+</section>

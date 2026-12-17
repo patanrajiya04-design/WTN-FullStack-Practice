@@ -1,0 +1,11 @@
+<section class="card">
+  <h2>Lifecycle log (the same lines appear in the browser console)</h2>
+  @if (log.lines().length === 0) {
+    <p class="muted">Nothing yet.</p>
+  }
+  <ol data-testid="log" style="list-style: none; padding-left: 0">
+    @for (line of log.lines(); track $index) {
+      <li style="font-family: monospace; font-size: 13px">{{ line }}</li>
+    }
+  </ol>
+</section>
