@@ -92,7 +92,7 @@ JDK 17, MySQL Server with Workbench, Postman. Follow the **[MySQL setup guide](.
 
 ### 2. Get the code
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/patanrajiya04-design/WTN-FullStack-Practice.git
 cd WTN-FullStack-Practice/Day-11-Resilience4J-Circuit-Breaker
 ```
 

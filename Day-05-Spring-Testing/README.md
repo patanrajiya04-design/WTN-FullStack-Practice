@@ -68,7 +68,7 @@ Only the **JDK 17** is needed to run the tests. The tests use a temporary in-mem
 
 ### 2. Get the code
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/patanrajiya04-design/WTN-FullStack-Practice.git
 cd WTN-FullStack-Practice/Day-05-Spring-Testing
 ```
 

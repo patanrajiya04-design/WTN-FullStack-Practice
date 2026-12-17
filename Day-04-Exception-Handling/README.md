@@ -55,7 +55,7 @@ JDK 17, MySQL Server with Workbench, Postman. See the **[MySQL setup guide](../d
 
 ### 2. Get the code
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/patanrajiya04-design/WTN-FullStack-Practice.git
 cd WTN-FullStack-Practice/Day-04-Exception-Handling
 ```
 

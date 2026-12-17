@@ -61,7 +61,7 @@ JDK 17, MySQL Server with Workbench, Postman, and **Docker Desktop** (the easies
 
 ### 2. Get the code
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/patanrajiya04-design/WTN-FullStack-Practice.git
 cd WTN-FullStack-Practice/Day-12-Kafka-Event-Driven
 ```
 
