@@ -19,7 +19,7 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 03 | [Day-03-JPA-Advanced](Day-03-JPA-Advanced) | Pagination, relationships, JPQL | Done |
 | 04 | [Day-04-Exception-Handling](Day-04-Exception-Handling) | Exceptions and validation | Done |
 | 05 | [Day-05-Spring-Testing](Day-05-Spring-Testing) | JUnit, Mockito, MockMvc | Done |
-| 06 | Day-06-OpenAPI | Swagger documentation | Planned |
+| 06 | [Day-06-OpenAPI](Day-06-OpenAPI) | Swagger documentation | Done |
 | 07-13 | Microservices days | Eureka, Gateway, Resilience4J, Kafka, GenAI | Planned |
 | 14-22 | React days | Components to API integration | Planned |
 | 24-33 | TypeScript and Angular days | TypeScript to Angular Material | Planned |
