@@ -1,0 +1,17 @@
+{
+  "name": "typescript-fundamentals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Day 24 - TypeScript fundamentals for the Student Management System",
+  "scripts": {
+    "build": "tsc",
+    "basics": "npm run build --silent && node dist/01-basics.js",
+    "student": "npm run build --silent && node dist/02-student-class.js",
+    "inheritance": "npm run build --silent && node dist/03-inheritance.js",
+    "interfaces": "npm run build --silent && node dist/04-interfaces.js",
+    "students": "npm run build --silent && node dist/05-student-array.js",
+    "all": "npm run build --silent && node dist/01-basics.js && node dist/02-student-class.js && node dist/03-inheritance.js && node dist/04-interfaces.js && node dist/05-student-array.js"
+  },
+  "engines": { "node": ">=22.12.0" },
+  "devDependencies": { "typescript": "5.9.3" }
+}
