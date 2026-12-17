@@ -11,7 +11,7 @@
 
 **We use a generative AI assistant as a helper (test ideas, error explanation, SQL, code review) and then CHECK everything it says by running it. An AI answer is a draft, not a fact.**
 
-> **Honest note:** the AI responses below were written by an AI assistant (Claude). The test results, SQL results and error messages are **real outputs** captured from this project on MySQL 8. Rajiya must still be able to explain every line in her own words.
+> **Honest note:** the AI responses below were written by an AI assistant. The test results, SQL results and error messages are **real outputs** captured from this project on MySQL 8. Rajiya must still be able to explain every line in her own words.
 
 ## Table of contents
 1. [Lab exercises covered](#lab-exercises-covered)

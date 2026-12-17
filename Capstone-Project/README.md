@@ -396,6 +396,5 @@ Every service has the same layers: `controller` -> `service` -> `repository` -> 
 
 ## 19. Notes on how this was built
 
-* This project, like the other days in this repository, was **written with the help of an AI assistant** (Claude), then compiled, tested and run on a real machine; the outputs and screenshots above are from those runs.
+* This project, like the other days in this repository, was **written with the help of an AI assistant**, then compiled, tested and run on a real machine; the outputs and screenshots above are from those runs.
 * Please make sure you follow your institute's rules on AI assistance for graded work, and be ready to **explain every part yourself** - section 16 is a good place to start.
-* Front-end design: a calm "campus operations console" look (deep navy header, teal accent, amber highlights) with plain CSS variables - no UI library.
