@@ -1,62 +1,159 @@
-# WTN Full Stack Practice
+<p align="center"><img src="docs/banner.svg" alt="WTN Full Stack Practice" width="100%"></p>
 
-**Wipro TalentNext day-wise hands-on lab: Spring Boot, React, TypeScript, Angular and a full-stack capstone, built around one Student Management System.**
+<p align="center"><b>Wipro TalentNext day-wise hands-on lab, built around one Student Management System.</b></p>
 
-![Java](https://img.shields.io/badge/Java-17-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F)
-![MySQL](https://img.shields.io/badge/MySQL-8-4479A1)
-![React](https://img.shields.io/badge/React-Vite-61DAFB)
-![Angular](https://img.shields.io/badge/Angular-TypeScript-DD0031)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-17-orange?logo=openjdk" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/Kafka-events-231F20?logo=apachekafka" alt="Kafka">
+  <img src="https://img.shields.io/badge/days-33%20%2B%20capstone-1d7f4d" alt="progress">
+</p>
 
-Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/` and a `README.md` that explains the concepts and gives copy-paste steps to run it.
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#the-learning-path">Learning path</a> ·
+  <a href="#all-projects">All projects</a> ·
+  <a href="#tools-to-install-once">Tools</a> ·
+  <a href="#how-each-folder-is-organised">Folder layout</a> ·
+  <a href="#good-to-know">Good to know</a>
+</p>
 
-## Progress
+---
 
-| Day | Folder | Topic | Status |
-|---|---|---|---|
-| 01 | [Day-01-Spring-REST](Day-01-Spring-REST) | Spring REST API fundamentals | Done |
-| 02 | [Day-02-Spring-Data-JPA](Day-02-Spring-Data-JPA) | JPA and MySQL | Done |
-| 03 | [Day-03-JPA-Advanced](Day-03-JPA-Advanced) | Pagination, relationships, JPQL | Done |
-| 04 | [Day-04-Exception-Handling](Day-04-Exception-Handling) | Exceptions and validation | Done |
-| 05 | [Day-05-Spring-Testing](Day-05-Spring-Testing) | JUnit, Mockito, MockMvc | Done |
-| 06 | [Day-06-OpenAPI](Day-06-OpenAPI) | Swagger documentation | Done |
-| 07 | [Day-07-Intro-to-Microservices](Day-07-Intro-to-Microservices) | Monolith, dependencies, architecture | Done |
-| 08 | [Day-08-Convert-Monolith-to-Microservices](Day-08-Convert-Monolith-to-Microservices) | Three independent services | Done |
-| 09 | [Day-09-Eureka-and-Feign](Day-09-Eureka-and-Feign) | Eureka, OpenFeign, LoadBalancer | Done |
-| 10 | [Day-10-Spring-Cloud-Gateway](Day-10-Spring-Cloud-Gateway) | API Gateway | Done |
-| 11 | [Day-11-Resilience4J-Circuit-Breaker](Day-11-Resilience4J-Circuit-Breaker) | Circuit breaker | Done |
-| 12 | [Day-12-Kafka-Event-Driven](Day-12-Kafka-Event-Driven) | Kafka | Done |
-| 13 | [Day-13-GenAI-and-Backend-Evaluation](Day-13-GenAI-and-Backend-Evaluation) | GenAI and backend mini-project | Done |
-| 14 | [Day-14-React-Intro-and-Setup](Day-14-React-Intro-and-Setup) | Node, Vite, file tour, Welcome component | Done |
-| 15 | [Day-15-React-Components](Day-15-React-Components) | Header, Footer, StudentList, StudentDetails, StudentCard | Done |
-| 16 | [Day-16-React-Props-and-State](Day-16-React-Props-and-State) | props, useState, counter, marks calculator, search | Done |
-| 17 | [Day-17-React-Events-Refs-Lifecycle](Day-17-React-Events-Refs-Lifecycle) | events, useRef, class lifecycle vs useEffect | Done |
-| 18 | [Day-18-React-Forms](Day-18-React-Forms) | controlled/uncontrolled forms, validation | Done |
-| 19 | [Day-19-HOC-and-Render-Props](Day-19-HOC-and-Render-Props) | withLogger HOC, render props | Done |
-| 20 | [Day-20-Context-API-and-Router](Day-20-Context-API-and-Router) | Router, Context, auth, protected route | Done |
-| 21 | [Day-21-Routing-Transitions-and-NodeJS](Day-21-Routing-Transitions-and-NodeJS) | nested/dynamic routes, Node.js | Done |
-| 22 | [Day-22-React-Backend-Integration](Day-22-React-Backend-Integration) | Spring Boot integration, mini-project | Done |
-| 23 | [Day-23-React-Evaluation-Preparation](Day-23-React-Evaluation-Preparation) | Revision, demo script, question bank | Done |
-| 24 | [Day-24-TypeScript](Day-24-TypeScript) | TypeScript fundamentals | Done |
-| 25 | [Day-25-Angular-CLI](Day-25-Angular-CLI) | Angular CLI, first components | Done |
-| 26 | [Day-26-Angular-Components-Data-Binding](Day-26-Angular-Components-Data-Binding) | Data binding | Done |
-| 27 | [Day-27-Angular-Directives-and-Pipes](Day-27-Angular-Directives-and-Pipes) | Directives and pipes | Done |
-| 28 | [Day-28-Angular-Component-Communication](Day-28-Angular-Component-Communication) | @Input and @Output | Done |
-| 29 | [Day-29-Angular-Lifecycle](Day-29-Angular-Lifecycle) | Lifecycle hooks | Done |
-| 30 | [Day-30-Angular-Services-DI](Day-30-Angular-Services-DI) | Services and dependency injection | Done |
-| 31 | [Day-31-Angular-Routing-REST](Day-31-Angular-Routing-REST) | Routing and REST integration | Done |
-| 32 | [Day-32-Angular-Forms](Day-32-Angular-Forms) | Template-driven and reactive forms | Done |
-| 33 | [Day-33-Angular-Material-Mini-Project](Day-33-Angular-Material-Mini-Project) | Angular Material mini-project | Done |
-| Capstone | [Capstone-Project](Capstone-Project) | Full-stack microservices app: JWT roles, Kafka notifications, React | Done |
+## Quick start
 
-## Tools you need (install once)
+> Every day is a **standalone project**. Open a folder, read its `README.md`, copy the commands. Nothing depends on another folder except the Capstone (which has its own guide).
+
+```bash
+git clone https://github.com/patanrajiya04-design/WTN-FullStack-Practice.git
+cd WTN-FullStack-Practice
+```
+
+| I want to... | Go to |
+|---|---|
+| See the finished product | [Capstone-Project](Capstone-Project) - login, roles, Kafka notifications, React |
+| Learn Spring Boot from scratch | [Day 01](Day-01-Spring-REST) |
+| Run a React day | any of [Day 14](Day-14-React-Intro-and-Setup) to [Day 22](Day-22-React-Backend-Integration): `npm install` then `npm run dev` |
+| Run an Angular day | any of [Day 25](Day-25-Angular-CLI) to [Day 33](Day-33-Angular-Material-Mini-Project): `npm install` then `npm start` |
+| Prepare for the evaluation | [Day 13](Day-13-GenAI-and-Backend-Evaluation) (backend) and [Day 23](Day-23-React-Evaluation-Preparation) (React) |
+
+## The learning path
+
+```
+ Spring REST ─► JPA + MySQL ─► Validation + Tests ─► Swagger
+      │
+      ▼
+ Monolith ─► 3 microservices ─► Eureka + Feign ─► Gateway ─► Circuit breaker ─► Kafka
+      │
+      ▼
+ React (components, state, forms, router, context) ─► talks to the Spring API
+      │
+      ▼
+ TypeScript ─► Angular (components, services, routing, forms, Material)
+      │
+      ▼
+ CAPSTONE: microservices + JWT roles + Kafka + React, all together
+```
+
+## All projects
+
+Click a phase to open it.
+
+<details open>
+<summary><b>Spring Boot and MySQL</b> &nbsp;·&nbsp; Days 01-06</summary>
+
+| Day | Project | What it covers |
+|:--:|---|---|
+| 01 | [Day-01-Spring-REST](Day-01-Spring-REST) | Spring REST API fundamentals |
+| 02 | [Day-02-Spring-Data-JPA](Day-02-Spring-Data-JPA) | JPA and MySQL |
+| 03 | [Day-03-JPA-Advanced](Day-03-JPA-Advanced) | Pagination, relationships, JPQL |
+| 04 | [Day-04-Exception-Handling](Day-04-Exception-Handling) | Exceptions and validation |
+| 05 | [Day-05-Spring-Testing](Day-05-Spring-Testing) | JUnit, Mockito, MockMvc |
+| 06 | [Day-06-OpenAPI](Day-06-OpenAPI) | Swagger documentation |
+
+</details>
+
+<details>
+<summary><b>Microservices</b> &nbsp;·&nbsp; Days 07-13</summary>
+
+| Day | Project | What it covers |
+|:--:|---|---|
+| 07 | [Day-07-Intro-to-Microservices](Day-07-Intro-to-Microservices) | Monolith, dependencies, architecture |
+| 08 | [Day-08-Convert-Monolith-to-Microservices](Day-08-Convert-Monolith-to-Microservices) | Three independent services |
+| 09 | [Day-09-Eureka-and-Feign](Day-09-Eureka-and-Feign) | Eureka, OpenFeign, LoadBalancer |
+| 10 | [Day-10-Spring-Cloud-Gateway](Day-10-Spring-Cloud-Gateway) | API Gateway |
+| 11 | [Day-11-Resilience4J-Circuit-Breaker](Day-11-Resilience4J-Circuit-Breaker) | Circuit breaker |
+| 12 | [Day-12-Kafka-Event-Driven](Day-12-Kafka-Event-Driven) | Kafka |
+| 13 | [Day-13-GenAI-and-Backend-Evaluation](Day-13-GenAI-and-Backend-Evaluation) | GenAI and backend mini-project |
+
+</details>
+
+<details>
+<summary><b>React</b> &nbsp;·&nbsp; Days 14-23</summary>
+
+| Day | Project | What it covers |
+|:--:|---|---|
+| 14 | [Day-14-React-Intro-and-Setup](Day-14-React-Intro-and-Setup) | Node, Vite, file tour, Welcome component |
+| 15 | [Day-15-React-Components](Day-15-React-Components) | Header, Footer, StudentList, StudentDetails, StudentCard |
+| 16 | [Day-16-React-Props-and-State](Day-16-React-Props-and-State) | props, useState, counter, marks calculator, search |
+| 17 | [Day-17-React-Events-Refs-Lifecycle](Day-17-React-Events-Refs-Lifecycle) | events, useRef, class lifecycle vs useEffect |
+| 18 | [Day-18-React-Forms](Day-18-React-Forms) | controlled/uncontrolled forms, validation |
+| 19 | [Day-19-HOC-and-Render-Props](Day-19-HOC-and-Render-Props) | withLogger HOC, render props |
+| 20 | [Day-20-Context-API-and-Router](Day-20-Context-API-and-Router) | Router, Context, auth, protected route |
+| 21 | [Day-21-Routing-Transitions-and-NodeJS](Day-21-Routing-Transitions-and-NodeJS) | nested/dynamic routes, Node.js |
+| 22 | [Day-22-React-Backend-Integration](Day-22-React-Backend-Integration) | Spring Boot integration, mini-project |
+| 23 | [Day-23-React-Evaluation-Preparation](Day-23-React-Evaluation-Preparation) | Revision, demo script, question bank |
+
+</details>
+
+<details>
+<summary><b>TypeScript and Angular</b> &nbsp;·&nbsp; Days 24-33</summary>
+
+| Day | Project | What it covers |
+|:--:|---|---|
+| 24 | [Day-24-TypeScript](Day-24-TypeScript) | TypeScript fundamentals |
+| 25 | [Day-25-Angular-CLI](Day-25-Angular-CLI) | Angular CLI, first components |
+| 26 | [Day-26-Angular-Components-Data-Binding](Day-26-Angular-Components-Data-Binding) | Data binding |
+| 27 | [Day-27-Angular-Directives-and-Pipes](Day-27-Angular-Directives-and-Pipes) | Directives and pipes |
+| 28 | [Day-28-Angular-Component-Communication](Day-28-Angular-Component-Communication) | @Input and @Output |
+| 29 | [Day-29-Angular-Lifecycle](Day-29-Angular-Lifecycle) | Lifecycle hooks |
+| 30 | [Day-30-Angular-Services-DI](Day-30-Angular-Services-DI) | Services and dependency injection |
+| 31 | [Day-31-Angular-Routing-REST](Day-31-Angular-Routing-REST) | Routing and REST integration |
+| 32 | [Day-32-Angular-Forms](Day-32-Angular-Forms) | Template-driven and reactive forms |
+| 33 | [Day-33-Angular-Material-Mini-Project](Day-33-Angular-Material-Mini-Project) | Angular Material mini-project |
+
+</details>
+
+## Tools to install once
 
 | Tool | Version | Used for |
 |---|---|---|
 | JDK | 17+ | All Spring Boot days |
-| MySQL Server + Workbench | 8.x | Day 02 onwards |
-| Postman | any | Testing APIs |
+| MySQL Server + Workbench | 8.x | Day 02 onwards (the data is always shown in MySQL) |
+| Docker Desktop | recent | Kafka (Day 12 and the Capstone) |
+| Postman | any | Testing the APIs |
 | Node.js | 22.12+ | React and Angular days |
 | Git | any | Getting the code |
 
-Every Spring project includes the Maven wrapper (`mvnw`, `mvnw.cmd`), so Maven itself is not needed. Open the README inside a day's folder for exact steps.
+Every Spring project includes the Maven wrapper (`mvnw`, `mvnw.cmd`), so Maven itself is not needed.
+
+## How each folder is organised
+
+```
+Day-XX-Topic/
+├── README.md        concepts, step-by-step run guide, real outputs, questions to expect
+├── src/             the code
+├── screenshots/     proof that it runs
+└── (pom.xml or package.json, tests, Postman collection where relevant)
+```
+
+## Good to know
+
+* **MySQL:** the default login in every `application.properties` is `root` / `root`. Change the password line if yours differs; the databases create themselves.
+* **Ports:** Spring services use 8080-8083 and Eureka 8761; React uses 5173 and Angular 4200.
+* **Tests:** run `./mvnw test` in a Spring project or `npm test` in a front-end project. They need no database or Kafka.
+* **Screenshots:** Days 01-08 need Postman or Workbench screenshots that must be taken on your own machine while following the day's steps.
+* **Honest note:** this repository was prepared with the help of an AI assistant, then compiled, tested and run. Follow your institute's rules for AI help in graded work, and make sure you can explain every part yourself.

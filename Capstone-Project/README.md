@@ -12,6 +12,18 @@
 
 # Capstone Project - Student Portal
 
+<p align="center">
+  <a href="#5-run-it---step-by-step"><b>Run it</b></a> ·
+  <a href="#6-practice-logins">Logins</a> ·
+  <a href="#7-screenshots">Screenshots</a> ·
+  <a href="#8-how-the-security-works">Security</a> ·
+  <a href="#12-tests">Tests</a> ·
+  <a href="#16-questions-your-teacher-may-ask">Teacher Q&amp;A</a>
+</p>
+
+> **In one minute:** start MySQL and Docker, run `bash scripts/start-all.sh`, then `cd frontend && npm install && npm run dev`, open http://localhost:5173 and sign in as `admin` / `admin123`.
+
+
 A complete **microservices** application: three Spring Boot services behind an API gateway, service discovery with Eureka,
 **JWT login with three roles** (Admin, Faculty, Student), **Kafka notifications**, MySQL databases and a React front end.
 It joins everything from Day 1 to Day 33 into one system.
@@ -258,6 +270,9 @@ The security tests in `student-service` use **real tokens from `/auth/login`**; 
 
 ## 13. Real outputs from my run
 
+<details>
+<summary><b>Show the saved output</b></summary>
+
 This is the full stack running on my machine (checks done with `curl` through the gateway; saved in `documentation/live-security-run.txt`):
 
 ```
@@ -282,7 +297,12 @@ The `409` is correct: marks for that student and course already existed from an 
 A moment later a score change (`MARKS_UPDATED`) produced the notification
 `"Your marks for Java Programming were updated: 95.0 (grade A+)"` (see the student screenshot in section 7).
 
+</details>
+
 ## 14. Show the data in MySQL
+
+<details>
+<summary><b>Show the saved output</b></summary>
 
 Open MySQL Workbench and run `database/show-data.sql`. My run produced:
 
@@ -298,6 +318,8 @@ notification_id	created_at	message	student_id
 ```
 Notice that `password_hash` is a long BCrypt string - the real password is not stored anywhere.
 
+</details>
+
 ## 15. Mapping to the lab exercises
 
 | Lab area | Where to find it |
@@ -310,6 +332,9 @@ Notice that `password_hash` is a long BCrypt string - the real password is not s
 | Testing, debugging and GenAI | Section 12, `documentation/Capstone.postman_collection.json`, Day-13 evaluation of AI answers |
 
 ## 16. Questions your teacher may ask
+
+<details>
+<summary><b>Open the questions and answers</b></summary>
 
 **What is a JWT?** A signed text token with three parts (header, payload, signature). The server signs it at login; later it only checks the signature, so it needs no session memory.
 
@@ -331,7 +356,12 @@ Notice that `password_hash` is a long BCrypt string - the real password is not s
 
 **Where is the weak spot of this design?** The shared secret (all services can *create* tokens, not only verify), the token in the browser, and no refresh/revocation. A production design would use an identity provider (OAuth2 / OpenID Connect) with asymmetric keys.
 
+</details>
+
 ## 17. Troubleshooting
+
+<details>
+<summary><b>Open the troubleshooting table</b></summary>
 
 | Problem | Fix |
 |---|---|
@@ -344,6 +374,8 @@ Notice that `password_hash` is a long BCrypt string - the real password is not s
 | Port already in use | Stop the other program, or `bash scripts/stop-all.sh` |
 | Kafka errors in the logs | Docker Desktop is not running (`docker compose up -d`). Marks still save |
 | Changed users but old ones remain | The seed only runs when the tables are empty; delete the databases (`DROP DATABASE studentdb;`) to start fresh |
+
+</details>
 
 ## 18. Project structure
 
