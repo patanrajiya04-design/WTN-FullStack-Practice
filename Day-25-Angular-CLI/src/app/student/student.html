@@ -1,0 +1,10 @@
+<h2>Students ({{ students.length }})</h2>
+<div class="grid">
+  @for (s of students; track s.id) {
+    <article class="card student-card">
+      <h3>{{ s.name }}</h3>
+      <p class="meta">ID {{ s.id }} - {{ s.department }}</p>
+      <p><span class="badge">Marks: {{ s.marks }}</span></p>
+    </article>
+  }
+</div>
