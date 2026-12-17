@@ -1,8 +1,9 @@
-# Starts ONE Kafka broker (no Zookeeper needed) on localhost:9092 and creates the topic "student-events".
+# Starts ONE Kafka broker (no Zookeeper needed) on localhost:9092. The topic "student-events" is created automatically on first use.
+# Tested: up, create topic, produce, consume, down (Kafka 4.3.1).
 # Usage:   docker compose up -d        (stop: docker compose down)
 services:
   kafka:
-    image: apache/kafka:latest
+    image: apache/kafka:4.3.1
     container_name: wtn-kafka-lab
     ports:
       - "9092:9092"

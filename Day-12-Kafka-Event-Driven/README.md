@@ -70,7 +70,7 @@ Open Docker Desktop and wait until it says "running". Then:
 ```bash
 docker compose up -d
 ```
-This downloads Kafka the first time and starts one broker on `localhost:9092`. Check with `docker ps` (you should see `wtn-kafka-lab`).
+This downloads Kafka (version 4.3.1) the first time and starts one broker on `localhost:9092`. Check with `docker ps` (you should see `wtn-kafka-lab`).
 
 > If port 9092 is already used on your computer, stop the other Kafka first.
 > **Without Docker:** download Kafka from <https://kafka.apache.org/downloads>, unzip it and follow the "KRaft" quick start in its documentation (`kafka-storage.sh format`, then `kafka-server-start.sh config/server.properties`; on Windows use the `.bat` files in `bin\windows`). This route was **not tested** for this project, so Docker is recommended.
@@ -108,7 +108,7 @@ The tests replace Kafka with mocks.
 
 **2. Register a student:** `POST http://localhost:8080/api/students`
 ```json
-{"studentName":"Aisha Khan","email":"aisha@example.com","department":"IT"}
+{"studentName":"Aisha Khan","email":"aisha12696@example.com","department":"IT"}
 ```
 Response `201 Created`:
 ```json
@@ -135,9 +135,9 @@ StudentEventConsumer  : Received student event: {"eventType":"STUDENT_REGISTERED
 docker exec wtn-kafka-lab /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic student-events --from-beginning --property print.key=true
 ```
 ```text
-4   {"eventType":"STUDENT_REGISTERED","studentId":4,"studentName":"Kafka Kid","email":"kafka@example.com","department":"IT","timestamp":"2026-12-17T13:28:36.429758Z"}
+4   {"eventType":"STUDENT_REGISTERED","studentId":4,"studentName":"Aisha Khan","email":"aisha12696@example.com","department":"IT","timestamp":"2026-12-17T13:51:12.475833Z"}
 ```
-(The text before the tab is the message **key**, the student id.) Topic details from `kafka-topics.sh --describe`: `Topic: student-events  PartitionCount: 1  ReplicationFactor: 1`.
+(The text before the tab is the message **key**, the student id. The timestamp is in UTC, which is why it is 5 hours 30 minutes behind the log time above.) Topic details from `kafka-topics.sh --describe`: `Topic: student-events  PartitionCount: 1  ReplicationFactor: 1`.
 
 ## Show the data in MySQL
 
