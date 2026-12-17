@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Rajiya Patan", "department": "CSE", "marks": 92 },
+  { "id": 2, "name": "Ravi Kumar", "department": "ECE", "marks": 71 },
+  { "id": 3, "name": "Sneha Reddy", "department": "CSE", "marks": 85 }
+]
