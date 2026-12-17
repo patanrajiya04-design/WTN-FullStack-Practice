@@ -153,6 +153,24 @@ POST http://localhost:8083/marks
 
 This is the price of splitting the databases: MySQL can no longer check the link for us, because the data lives in different places. The services must **talk to each other**. To do that they must first **find** each other. That is Day 09 (Eureka and OpenFeign).
 
+## Screenshots
+
+Captured from the running application in a browser (the browser's own JSON view with *Pretty-print* ticked). The address of each request is written under the picture.
+
+| student-service Swagger UI | student-service data |
+|---|---|
+| ![student-service Swagger UI](screenshots/01-student-service-swagger.jpg) | ![student-service data](screenshots/02-student-service-students.jpg) |
+| `student-service /swagger-ui.html` | `GET /students (port 8081)` |
+
+| course-service data | marks-service data |
+|---|---|
+| ![course-service data](screenshots/03-course-service-courses.jpg) | ![marks-service data](screenshots/04-marks-service-marks.jpg) |
+| `GET /courses (port 8082)` | `GET /marks (port 8083)` |
+
+*(Captured with the app on ports 18091-18093 because 8081-8083 were busy on the development machine. On your computer use ports 8081-8083.)*
+
+> **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
+
 ## Project layout
 
 ```text

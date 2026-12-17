@@ -127,6 +127,19 @@ Try creating the same email twice in Postman: the first works, the second return
  "message":"Invalid marks 101.0. Marks must be between 0 and 100","path":"/students/1/marks"}
 ```
 
+## Screenshots
+
+Captured from the running application in a browser (the browser's own JSON view with *Pretty-print* ticked). The address of each request is written under the picture.
+
+| 404 with a clear message | 400 for a wrong id type |
+|---|---|
+| ![404 with a clear message](screenshots/01-404-student-not-found.jpg) | ![400 for a wrong id type](screenshots/02-400-invalid-id.jpg) |
+| `GET /students/999` | `GET /students/abc` |
+
+*(Captured with the app on port 18090 because 8080 was busy on the development machine. On your computer use port 8080.)*
+
+> **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
+
 ## Project layout
 
 ```text

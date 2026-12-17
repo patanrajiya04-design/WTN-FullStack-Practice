@@ -146,6 +146,19 @@ Base URL: `http://localhost:8080`
 | PUT update student (`/students/1`) | `200 OK` |
 | DELETE student (`/students/2`) | `204 No Content` |
 
+## Screenshots
+
+Captured from the running application in a browser (the browser's own JSON view with *Pretty-print* ticked). The address of each request is written under the picture.
+
+| GET all students | GET one student |
+|---|---|
+| ![GET all students](screenshots/01-get-all-students.jpg) | ![GET one student](screenshots/02-get-student-by-id.jpg) |
+| `GET /students` | `GET /students/2` |
+
+*(Captured with the app on port 18090 because 8080 was busy on the development machine. On your computer use port 8080.)*
+
+> **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
+
 ## Project layout
 
 ```text

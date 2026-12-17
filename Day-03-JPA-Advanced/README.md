@@ -172,6 +172,19 @@ JOIN courses c ON c.course_id = sc.course_id;
 }
 ```
 
+## Screenshots
+
+Captured from the running application in a browser (the browser's own JSON view with *Pretty-print* ticked). The address of each request is written under the picture.
+
+| JPQL statistics per department | Departments |
+|---|---|
+| ![JPQL statistics per department](screenshots/01-department-statistics-jpql.jpg) | ![Departments](screenshots/02-departments-list.jpg) |
+| `GET /students/statistics` | `GET /departments` |
+
+*(Captured with the app on port 18090 because 8080 was busy on the development machine. On your computer use port 8080.)*
+
+> **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
+
 ## Project layout
 
 ```text

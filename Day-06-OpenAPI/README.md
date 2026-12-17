@@ -95,7 +95,7 @@ Create a student from Swagger UI, then run the `SELECT` again to show the new ro
 |---|---|
 | ![Swagger overview](screenshots/01-swagger-ui-overview.jpg) | ![Execute](screenshots/02-swagger-execute-page-endpoint.jpg) |
 
-*(Captured with the app running on port 8090 because 8080 was busy on the development machine. On your computer the address is port 8080.)*
+*(Captured with the app running on port 18090 because 8080 was busy on the development machine. On your computer the address is port 8080.)*
 
 ## Project layout
 

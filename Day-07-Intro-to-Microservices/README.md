@@ -172,6 +172,19 @@ FROM students s JOIN departments d ON s.department_id = d.department_id;
 
 Tables created: `courses`, `departments`, `marks`, `students`. The `marks` table has foreign keys to `students` and `courses`.
 
+## Screenshots
+
+Captured from the running application in a browser (the browser's own JSON view with *Pretty-print* ticked). The address of each request is written under the picture.
+
+| Swagger UI of the monolith |
+|---|
+| ![Swagger UI of the monolith](screenshots/01-swagger-ui-monolith.jpg) |
+| `GET /swagger-ui.html` |
+
+*(Captured with the app on port 18090 because 8080 was busy on the development machine. On your computer use port 8080.)*
+
+> **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
+
 ## Questions your teacher may ask
 
 **What is a monolithic application?** An application built and deployed as a single unit, usually with one codebase and one database.

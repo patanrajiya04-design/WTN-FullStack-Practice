@@ -121,6 +121,10 @@ void createStudent() {
 }
 ```
 
+## Screenshots
+
+This day is about tests, so the proof is the test report. Run `./mvnw test` on your computer and save a screenshot of the terminal showing `Tests run: 25, Failures: 0, Errors: 0` in a `screenshots/` folder in this project, then list it here.
+
 ## Concepts explained simply
 
 | Term | Meaning in plain words |

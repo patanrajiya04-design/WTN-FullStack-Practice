@@ -121,6 +121,19 @@ Call `POST /students` in Postman, then run `SELECT * FROM students;` again: the 
 
 Example: `GET /students/marks-above/80` returns Rajiya (88.5), Sneha (92) and Meena (81).
 
+## Screenshots
+
+Captured from the running application in a browser (the browser's own JSON view with *Pretty-print* ticked). The address of each request is written under the picture.
+
+| Students of one department | Students above 80 marks |
+|---|---|
+| ![Students of one department](screenshots/01-students-by-department.jpg) | ![Students above 80 marks](screenshots/02-students-marks-above-80.jpg) |
+| `GET /students/department/CSE` | `GET /students/marks-above/80` |
+
+*(Captured with the app on port 18090 because 8080 was busy on the development machine. On your computer use port 8080.)*
+
+> **Add your own:** the Postman (and MySQL Workbench, from Day 02) screenshots must be taken on your own computer while you follow the steps above. Save them in this `screenshots/` folder and list them here.
+
 ## Project layout
 
 ```text
