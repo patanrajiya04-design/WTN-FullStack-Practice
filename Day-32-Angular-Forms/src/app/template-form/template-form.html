@@ -1,0 +1,32 @@
+<section class="card">
+  <h2>Exercise 1: Template-driven registration form</h2>
+  @if (message()) { <p class="notice ok" data-testid="t-message">{{ message() }}</p> }
+  @if (error()) { <p class="notice error" role="alert" data-testid="t-error">{{ error() }}</p> }
+
+  <!-- #f="ngForm" gives us the form object; novalidate lets Angular, not the browser, show the messages -->
+  <form #f="ngForm" (ngSubmit)="submit(f)" novalidate>
+    <label for="t-name">Name</label>
+    <input id="t-name" name="studentName" [(ngModel)]="model.studentName" #n="ngModel" required minlength="3" />
+    @if (n.invalid && (n.touched || f.submitted)) {
+      <div class="error" role="alert">
+        @if (n.errors?.['required']) { Name is required } @else { Name needs at least 3 letters }
+      </div>
+    }
+
+    <label for="t-dept">Department</label>
+    <select id="t-dept" name="department" [(ngModel)]="model.department" #d="ngModel" required>
+      <option value="">Choose...</option><option>CSE</option><option>ECE</option><option>IT</option><option>MECH</option>
+    </select>
+    @if (d.invalid && (d.touched || f.submitted)) { <div class="error" role="alert">Choose a department</div> }
+
+    <label for="t-email">Email</label>
+    <input id="t-email" name="email" [(ngModel)]="model.email" #e="ngModel" required email />
+    @if (e.invalid && (e.touched || f.submitted)) {
+      <div class="error" role="alert">
+        @if (e.errors?.['required']) { Email is required } @else { Enter a valid email address }
+      </div>
+    }
+
+    <p><button type="submit">Register</button></p>
+  </form>
+</section>

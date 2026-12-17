@@ -1,0 +1,51 @@
+<section class="card">
+  <h2>Exercise 2 to 5: Reactive form with validation</h2>
+  @if (message()) { <p class="notice ok" data-testid="r-message">{{ message() }}</p> }
+  @if (error()) { <p class="notice error" role="alert" data-testid="r-error">{{ error() }}</p> }
+
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <label for="r-name">Name</label>
+    <input id="r-name" formControlName="studentName" />
+    @if (show('studentName')) {
+      <div class="error" role="alert">
+        @if (f.studentName.errors?.['required']) { Name is required }
+        @else if (f.studentName.errors?.['minlength']) { Name needs at least {{ f.studentName.errors?.['minlength'].requiredLength }} letters (you typed {{ f.studentName.errors?.['minlength'].actualLength }}) }
+      </div>
+    }
+
+    <label for="r-email">Email</label>
+    <input id="r-email" formControlName="email" />
+    @if (show('email')) {
+      <div class="error" role="alert">
+        @if (f.email.errors?.['required']) { Email is required } @else { Enter a valid email address }
+      </div>
+    }
+
+    <label for="r-phone">Phone (10 digits, starts with 6 to 9)</label>
+    <input id="r-phone" formControlName="phone" />
+    @if (show('phone')) {
+      <div class="error" role="alert">
+        @if (f.phone.errors?.['required']) { Phone is required } @else { Phone must be 10 digits and start with 6, 7, 8 or 9 }
+      </div>
+    }
+
+    <label for="r-dept">Department</label>
+    <select id="r-dept" formControlName="department">
+      <option value="">Choose...</option><option>CSE</option><option>ECE</option><option>IT</option><option>MECH</option>
+    </select>
+    @if (show('department')) { <div class="error" role="alert">Choose a department</div> }
+
+    <label for="r-sem">Semester (1 to 8)</label>
+    <input id="r-sem" type="number" formControlName="semester" />
+    @if (show('semester')) {
+      <div class="error" role="alert">
+        @if (f.semester.errors?.['min']) { Semester cannot be less than 1 }
+        @else if (f.semester.errors?.['max']) { Semester cannot be more than 8 }
+        @else { Semester is required }
+      </div>
+    }
+
+    <p class="muted">Form valid: <strong data-testid="valid">{{ form.valid }}</strong></p>
+    <p><button type="submit">Register</button></p>
+  </form>
+</section>
