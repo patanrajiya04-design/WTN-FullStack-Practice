@@ -1,12 +1,12 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 09 - Eureka and OpenFeign" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring%20Cloud-2025.0-6DB33F" alt="Spring Cloud">
-  <img src="https://img.shields.io/badge/Eureka-discovery-2563EB" alt="Eureka">
-  <img src="https://img.shields.io/badge/OpenFeign-client-0891B2" alt="OpenFeign">
-  <img src="https://img.shields.io/badge/Tests-25%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring%20Cloud-2025.0-6DB33F?style=flat-square" alt="Spring Cloud">
+  <img src="https://img.shields.io/badge/Eureka-discovery-2563EB?style=flat-square" alt="Eureka">
+  <img src="https://img.shields.io/badge/OpenFeign-client-0891B2?style=flat-square" alt="OpenFeign">
+  <img src="https://img.shields.io/badge/Tests-25%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 09 · Netflix OSS and Spring Cloud: Eureka and OpenFeign

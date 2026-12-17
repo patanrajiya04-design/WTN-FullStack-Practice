@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 08 - Convert Monolith into Microservices" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Architecture-Microservices-06B6D4" alt="Microservices">
-  <img src="https://img.shields.io/badge/MySQL-3%20databases-4479A1" alt="MySQL">
-  <img src="https://img.shields.io/badge/Tests-18%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Architecture-Microservices-06B6D4?style=flat-square" alt="Microservices">
+  <img src="https://img.shields.io/badge/MySQL-3%20databases-4479A1?style=flat-square" alt="MySQL">
+  <img src="https://img.shields.io/badge/Tests-18%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 08 · Convert the Monolith into Microservices

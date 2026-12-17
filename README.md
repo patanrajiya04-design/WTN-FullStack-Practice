@@ -3,13 +3,13 @@
 <p align="center"><b>Wipro TalentNext day-wise hands-on lab, built around one Student Management System.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange?logo=openjdk" alt="Java">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white" alt="Angular">
-  <img src="https://img.shields.io/badge/Kafka-events-231F20?logo=apachekafka" alt="Kafka">
-  <img src="https://img.shields.io/badge/days-33%20%2B%20capstone-1d7f4d" alt="progress">
+  <img src="https://img.shields.io/badge/Java-17-orange?logo=openjdk&style=flat-square" alt="Java">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white&style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white&style=flat-square" alt="MySQL">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React">
+  <img src="https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white&style=flat-square" alt="Angular">
+  <img src="https://img.shields.io/badge/Kafka-events-231F20?logo=apachekafka&style=flat-square" alt="Kafka">
+  <img src="https://img.shields.io/badge/days-33%20%2B%20capstone-1d7f4d?style=flat-square" alt="progress">
 </p>
 
 <p align="center">

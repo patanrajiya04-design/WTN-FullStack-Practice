@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 06 - OpenAPI and Swagger UI" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/springdoc--openapi-2.8-85EA2D" alt="springdoc">
-  <img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539" alt="OpenAPI">
-  <img src="https://img.shields.io/badge/Tests-25%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/springdoc--openapi-2.8-85EA2D?style=flat-square" alt="springdoc">
+  <img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square" alt="OpenAPI">
+  <img src="https://img.shields.io/badge/Tests-25%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 06 · API Documentation using OpenAPI

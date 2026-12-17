@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 10 - Spring Cloud Gateway" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring%20Cloud-Gateway-6DB33F" alt="Gateway">
-  <img src="https://img.shields.io/badge/Routing-lb%3A%2F%2F-C026D3" alt="Routing">
-  <img src="https://img.shields.io/badge/Tests-26%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring%20Cloud-Gateway-6DB33F?style=flat-square" alt="Gateway">
+  <img src="https://img.shields.io/badge/Routing-lb%3A%2F%2F-C026D3?style=flat-square" alt="Routing">
+  <img src="https://img.shields.io/badge/Tests-26%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 10 · Spring Cloud Gateway

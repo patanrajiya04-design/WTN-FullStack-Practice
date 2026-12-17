@@ -1,10 +1,10 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 13 - GenAI and Backend Evaluation" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GenAI-assisted-8B5CF6" alt="GenAI">
-  <img src="https://img.shields.io/badge/Test%20cases-14%2F14%20passed-brightgreen" alt="Tests">
-  <img src="https://img.shields.io/badge/SQL-verified%20on%20MySQL-4479A1" alt="SQL">
-  <img src="https://img.shields.io/badge/Mini%20project-complete-06B6D4" alt="Mini project">
+  <img src="https://img.shields.io/badge/GenAI-assisted-8B5CF6?style=flat-square" alt="GenAI">
+  <img src="https://img.shields.io/badge/Test%20cases-14%2F14%20passed-brightgreen?style=flat-square" alt="Tests">
+  <img src="https://img.shields.io/badge/SQL-verified%20on%20MySQL-4479A1?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/Mini%20project-complete-06B6D4?style=flat-square" alt="Mini project">
 </p>
 
 # Day 13 · GenAI and Backend Evaluation

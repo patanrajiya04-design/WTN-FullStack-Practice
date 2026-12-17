@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 11 - Circuit Breaker with Resilience4J" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Resilience4J-circuit%20breaker-FB923C" alt="Resilience4J">
-  <img src="https://img.shields.io/badge/States-CLOSED%20%7C%20OPEN%20%7C%20HALF__OPEN-informational" alt="States">
-  <img src="https://img.shields.io/badge/Tests-28%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Resilience4J-circuit%20breaker-FB923C?style=flat-square" alt="Resilience4J">
+  <img src="https://img.shields.io/badge/States-CLOSED%20%7C%20OPEN%20%7C%20HALF__OPEN-informational?style=flat-square" alt="States">
+  <img src="https://img.shields.io/badge/Tests-28%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 11 · Circuit Breaker using Resilience4J

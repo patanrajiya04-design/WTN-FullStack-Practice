@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 12 - Event-driven microservices with Kafka" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Apache%20Kafka-events-EA580C" alt="Kafka">
-  <img src="https://img.shields.io/badge/Pattern-Producer%20%2F%20Consumer-8B5CF6" alt="Pattern">
-  <img src="https://img.shields.io/badge/Tests-29%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Apache%20Kafka-events-EA580C?style=flat-square" alt="Kafka">
+  <img src="https://img.shields.io/badge/Pattern-Producer%20%2F%20Consumer-8B5CF6?style=flat-square" alt="Pattern">
+  <img src="https://img.shields.io/badge/Tests-29%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 12 · Event-Driven Communication with Apache Kafka

@@ -1,9 +1,9 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 24 - TypeScript Fundamentals" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node-22.12%2B-339933" alt="Node">
-  <img src="https://img.shields.io/badge/Programs-5%20run%20OK-brightgreen" alt="Programs">
+  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node-22.12%2B-339933?style=flat-square" alt="Node">
+  <img src="https://img.shields.io/badge/Programs-5%20run%20OK-brightgreen?style=flat-square" alt="Programs">
 </p>
 
 # Day 24 · TypeScript Fundamentals

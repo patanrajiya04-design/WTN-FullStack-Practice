@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 01 - Spring REST API Fundamentals" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F" alt="Spring Boot 3.5">
-  <img src="https://img.shields.io/badge/Maven-wrapper%20included-C71A36" alt="Maven">
-  <img src="https://img.shields.io/badge/Postman-collection%20included-FF6C37" alt="Postman">
-  <img src="https://img.shields.io/badge/Tests-3%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square" alt="Spring Boot 3.5">
+  <img src="https://img.shields.io/badge/Maven-wrapper%20included-C71A36?style=flat-square" alt="Maven">
+  <img src="https://img.shields.io/badge/Postman-collection%20included-FF6C37?style=flat-square" alt="Postman">
+  <img src="https://img.shields.io/badge/Tests-3%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 01 · Spring REST API Fundamentals

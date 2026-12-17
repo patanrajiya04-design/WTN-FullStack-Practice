@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 05 - Spring Testing and Mocking" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17-orange" alt="Java 17">
-  <img src="https://img.shields.io/badge/JUnit-5-25A162" alt="JUnit 5">
-  <img src="https://img.shields.io/badge/Mockito-mocks-78A641" alt="Mockito">
-  <img src="https://img.shields.io/badge/MockMvc-integration-6DB33F" alt="MockMvc">
-  <img src="https://img.shields.io/badge/Tests-24%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/JUnit-5-25A162?style=flat-square" alt="JUnit 5">
+  <img src="https://img.shields.io/badge/Mockito-mocks-78A641?style=flat-square" alt="Mockito">
+  <img src="https://img.shields.io/badge/MockMvc-integration-6DB33F?style=flat-square" alt="MockMvc">
+  <img src="https://img.shields.io/badge/Tests-24%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 05 · Spring Testing and Mocking

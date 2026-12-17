@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 27 - Directives and Pipes" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Angular-21-DD0031" alt="Angular">
-  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node-22.12%2B-339933" alt="Node">
-  <img src="https://img.shields.io/badge/Design-scrapbook-C9A66B" alt="Design style">
-  <img src="https://img.shields.io/badge/Tests-6%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/Angular-21-DD0031?style=flat-square" alt="Angular">
+  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node-22.12%2B-339933?style=flat-square" alt="Node">
+  <img src="https://img.shields.io/badge/Design-scrapbook-C9A66B?style=flat-square" alt="Design style">
+  <img src="https://img.shields.io/badge/Tests-6%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 27 · Directives and Pipes

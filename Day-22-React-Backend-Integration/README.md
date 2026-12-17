@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="Day 22 - ReactJS Evaluation and Backend Integration" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-19-61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Vite-8-646CFF" alt="Vite">
-  <img src="https://img.shields.io/badge/Node-22.12%2B-339933" alt="Node">
-  <img src="https://img.shields.io/badge/Design-neo%20classical-8C6D1F" alt="Design style">
-  <img src="https://img.shields.io/badge/Tests-9%20passing-brightgreen" alt="Tests">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square" alt="React">
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square" alt="Vite">
+  <img src="https://img.shields.io/badge/Node-22.12%2B-339933?style=flat-square" alt="Node">
+  <img src="https://img.shields.io/badge/Design-neo%20classical-8C6D1F?style=flat-square" alt="Design style">
+  <img src="https://img.shields.io/badge/Tests-9%20passing-brightgreen?style=flat-square" alt="Tests">
 </p>
 
 # Day 22 · ReactJS Evaluation and Backend Integration
