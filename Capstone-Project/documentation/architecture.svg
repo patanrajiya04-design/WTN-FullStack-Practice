@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="100%" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker>
+<marker id="k" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c2410c"/></marker></defs>
+<rect width="1200" height="640" fill="#f8fafc"/>
+<text x="600" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#12263f">Capstone architecture</text>
+<g font-size="15" text-anchor="middle">
+<rect x="40" y="90" width="170" height="90" rx="12" fill="#12263f"/><text x="125" y="128" fill="#fff" font-weight="700">React frontend</text><text x="125" y="150" fill="#9ad8cf" font-size="13">Vite · port 5173</text>
+<rect x="270" y="90" width="190" height="90" rx="12" fill="#0f9d8a"/><text x="365" y="128" fill="#fff" font-weight="700">API gateway</text><text x="365" y="150" fill="#e6fffb" font-size="13">port 8080 · routes /api/**</text>
+<rect x="270" y="250" width="190" height="70" rx="12" fill="#f2a93b"/><text x="365" y="283" fill="#12263f" font-weight="700">Eureka server</text><text x="365" y="303" fill="#12263f" font-size="13">port 8761 · service registry</text>
+<rect x="540" y="60" width="230" height="130" rx="12" fill="#fff" stroke="#12263f" stroke-width="2"/><text x="655" y="90" fill="#12263f" font-weight="700">student-service :8081</text><text x="655" y="112" fill="#475569" font-size="13">/auth/login issues the JWT</text><text x="655" y="132" fill="#475569" font-size="13">students · users · notifications</text><text x="655" y="152" fill="#475569" font-size="13">Resilience4J circuit breaker</text><text x="655" y="172" fill="#0f9d8a" font-size="13" font-weight="700">MySQL: studentdb</text>
+<rect x="540" y="230" width="230" height="100" rx="12" fill="#fff" stroke="#12263f" stroke-width="2"/><text x="655" y="260" fill="#12263f" font-weight="700">course-service :8082</text><text x="655" y="282" fill="#475569" font-size="13">courses (ADMIN writes)</text><text x="655" y="312" fill="#0f9d8a" font-size="13" font-weight="700">MySQL: coursedb</text>
+<rect x="540" y="370" width="230" height="130" rx="12" fill="#fff" stroke="#12263f" stroke-width="2"/><text x="655" y="400" fill="#12263f" font-weight="700">marks-service :8083</text><text x="655" y="422" fill="#475569" font-size="13">marks · report from 3 services</text><text x="655" y="442" fill="#475569" font-size="13">Feign clients forward the JWT</text><text x="655" y="480" fill="#0f9d8a" font-size="13" font-weight="700">MySQL: marksdb</text>
+<rect x="880" y="210" width="260" height="120" rx="12" fill="#c2410c"/><text x="1010" y="245" fill="#fff" font-weight="700">Kafka broker :9092</text><text x="1010" y="270" fill="#ffe8d9" font-size="13">topic student-events</text><text x="1010" y="292" fill="#ffe8d9" font-size="13">topic marks-events</text>
+<rect x="40" y="400" width="400" height="190" rx="12" fill="#eef3f9" stroke="#b9c4d3"/><text x="240" y="430" fill="#12263f" font-weight="700">Security in one picture</text>
+<text x="60" y="458" text-anchor="start" fill="#334155" font-size="13.5">1. POST /api/auth/login  →  student-service checks BCrypt hash</text>
+<text x="60" y="482" text-anchor="start" fill="#334155" font-size="13.5">2. It returns a signed JWT (role, studentId, expiry)</text>
+<text x="60" y="506" text-anchor="start" fill="#334155" font-size="13.5">3. Browser sends  Authorization: Bearer &lt;JWT&gt;  every time</text>
+<text x="60" y="530" text-anchor="start" fill="#334155" font-size="13.5">4. EACH service verifies the signature (same secret)</text>
+<text x="60" y="554" text-anchor="start" fill="#334155" font-size="13.5">5. @PreAuthorize decides: 401 no token · 403 wrong role</text>
+<text x="60" y="578" text-anchor="start" fill="#334155" font-size="13.5">6. Feign copies the header to the next service</text>
+</g>
+<g stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<line x1="210" y1="135" x2="268" y2="135"/>
+<line x1="460" y1="115" x2="538" y2="115"/><line x1="460" y1="150" x2="538" y2="270"/><line x1="460" y1="165" x2="538" y2="400"/>
+<line x1="365" y1="250" x2="365" y2="182" stroke-dasharray="6 5"/>
+<line x1="655" y1="370" x2="655" y2="334"/>
+<path d="M540 440 C 485 440 485 150 540 150"/>
+</g>
+<g stroke="#c2410c" stroke-width="2.5" fill="none" marker-end="url(#k)" stroke-dasharray="7 5">
+<path d="M770 430 Q 960 440 975 332"/><path d="M880 270 Q 800 230 772 150"/>
+</g>
+<g font-size="12" fill="#475569"><text x="490" y="108">REST</text><text x="830" y="470" fill="#c2410c" font-weight="700">publish MARKS_ADDED</text><text x="905" y="190" fill="#c2410c" font-weight="700">consume → notification</text><text x="722" y="357" fill="#475569">Feign + JWT</text><text x="440" y="300" fill="#475569" font-size="11">Feign + JWT</text></g>
+</svg>

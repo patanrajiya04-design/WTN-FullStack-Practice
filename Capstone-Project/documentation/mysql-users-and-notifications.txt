@@ -1,0 +1,8 @@
+id	username	password_hash_start	role	student_id
+1	rajiya	$2a$10$1HwLJ8k/6qu1/	STUDENT	1
+2	ravi	$2a$10$EosZXqumXN9rk	STUDENT	2
+3	admin	$2a$10$abtvZXw9i5DjM	ADMIN	NULL
+4	faculty	$2a$10$NRQzBZgwG6XkG	FACULTY	NULL
+notification_id	created_at	message	student_id
+1	2026-12-17 18:23:52.324004	Your marks for Java Programming were updated: 95.0 (grade A+)	1
+2	2026-12-17 18:27:11.240456	Your marks for Spring Boot Microservices were published: 88.0 (grade A)	1

@@ -1,0 +1,16 @@
+no token  GET /students      : 401
+bad login POST /auth/login   : 401
+admin     GET /students      : 200
+faculty   GET /students      : 200
+faculty   POST /students     : 403
+student   GET /students      : 403
+student   GET /students/1 own: 200
+student   GET /students/2    : 403
+student   GET /courses       : 200
+student   POST /courses      : 403
+--- faculty enters marks for student 1 / course 1
+{"timestamp":"2026-12-17T23:53:39.591835","status":409,"error":"Conflict","message":"Marks already exist for this student and course","path":"/marks","fieldErrors":null}
+student   own report         : 200
+student   other's marks      : 403
+--- notifications for student 1 (created from the Kafka event):
+[]

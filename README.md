@@ -47,7 +47,7 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 31 | [Day-31-Angular-Routing-REST](Day-31-Angular-Routing-REST) | Routing and REST integration | Done |
 | 32 | [Day-32-Angular-Forms](Day-32-Angular-Forms) | Template-driven and reactive forms | Done |
 | 33 | [Day-33-Angular-Material-Mini-Project](Day-33-Angular-Material-Mini-Project) | Angular Material mini-project | Done |
-| Capstone | Capstone-Project | Full-stack microservices app with JWT | Planned |
+| Capstone | [Capstone-Project](Capstone-Project) | Full-stack microservices app: JWT roles, Kafka notifications, React | Done |
 
 ## Tools you need (install once)
 
