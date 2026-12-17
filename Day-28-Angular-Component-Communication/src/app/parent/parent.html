@@ -1,0 +1,26 @@
+<section class="card">
+  <h2>Parent component</h2>
+  <p class="muted">The parent holds the data. Arrows: data goes DOWN with &#64;Input, events go UP with &#64;Output.</p>
+  <button class="secondary" (click)="nextFeatured()">Change the featured student</button>
+
+  <h3>Exercise 2 and 3: child component</h3>
+  <app-child [student]="featured" (selected)="onStudentSelected($event)" />
+
+  @if (selected) {
+    <p class="notice ok" data-testid="selected">Selected in the parent: <strong>{{ selected.name }}</strong> ({{ selected.department }})</p>
+  }
+  <ul data-testid="log">
+    @for (m of messages; track $index) { <li>{{ m }}</li> }
+  </ul>
+</section>
+
+<div style="height: 18px"></div>
+
+<section class="card">
+  <h2>Exercise 4 and 5: reusable StudentCard, used many times</h2>
+  <div class="grid">
+    @for (s of students; track s.id) {
+      <app-student-card [student]="s" [highlight]="selected?.id === s.id" (picked)="onStudentSelected($event)" />
+    }
+  </div>
+</section>

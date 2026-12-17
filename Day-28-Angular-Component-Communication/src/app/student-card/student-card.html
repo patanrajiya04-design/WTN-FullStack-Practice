@@ -1,0 +1,6 @@
+<article class="card student-card" [class.picked]="highlight" [style.outline]="highlight ? '3px solid currentColor' : 'none'">
+  <h3>{{ student.name }}</h3>
+  <p class="meta">ID {{ student.id }} - {{ student.department }}</p>
+  <p><span class="badge" [class.pass]="student.marks >= 40" [class.fail]="student.marks < 40">{{ student.marks }}</span></p>
+  <button class="secondary" (click)="picked.emit(student)">Select</button>
+</article>
