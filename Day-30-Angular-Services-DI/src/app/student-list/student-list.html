@@ -1,0 +1,28 @@
+<section class="card">
+  <h2>Students from StudentService</h2>
+  @if (message) { <p class="notice ok" data-testid="message">{{ message }}</p> }
+  @if (error) { <p class="notice error" data-testid="error">{{ error }}</p> }
+
+  <table>
+    <thead><tr><th>ID</th><th>Name</th><th>Department</th><th>Marks</th><th>Actions</th></tr></thead>
+    <tbody>
+      @for (s of students; track s.id) {
+        <tr>
+          <td>{{ s.id }}</td><td>{{ s.name }}</td><td>{{ s.department }}</td><td>{{ s.marks }}</td>
+          <td>
+            <button class="secondary" (click)="addMark(s)">+5 marks</button>
+            <button class="danger" (click)="remove(s)">Delete</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+
+  <h3>Add a student</h3>
+  <div class="row">
+    <div><label for="n">Name</label><input id="n" [(ngModel)]="newName" name="n" /></div>
+    <div><label for="d">Department</label><input id="d" [(ngModel)]="newDepartment" name="d" /></div>
+    <div><label for="m">Marks</label><input id="m" type="number" [(ngModel)]="newMarks" name="m" /></div>
+  </div>
+  <button (click)="add()">Add student</button>
+</section>

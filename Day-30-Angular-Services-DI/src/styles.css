@@ -1,0 +1,38 @@
+
+:root{--bg:#fff4cc;--card:#ffffff;--ink:#111111;--muted:#444444;--brand:#ff6b9d;--brand2:#a7f3d0;--ok:#16a34a;--bad:#dc2626;--line:#111111}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:#fff4cc;color:#111111;line-height:1.5}
+.app{max-width:980px;margin:0 auto;padding:0 20px 40px}
+header.site{background:#8ec5ff;color:#111111;padding:24px 22px;border-radius:12px;margin-bottom:24px;border:3px solid #111;}
+header.site h1{margin:0;font-size:26px;font-family:"Segoe UI",system-ui,Arial,sans-serif;}header.site p{margin:4px 0 0;color:#111111;font-size:14px}
+nav.menu{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+nav.menu a{color:#111111;text-decoration:none;padding:6px 14px;border-radius:10px;font-size:14px;border:1px solid transparent}
+nav.menu a:hover{border-color:#111111}nav.menu a.active{background:#ff6b9d;color:#111;font-weight:700}
+footer.site{margin-top:32px;text-align:center;color:#444444;font-size:13px}
+.card{background:#ffffff;border:3px solid #111;border-radius:12px;padding:18px;box-shadow:6px 6px 0 #111}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.student-card h3{margin:0 0 6px;font-size:17px;font-family:"Segoe UI",system-ui,Arial,sans-serif}.student-card .meta{color:#444444;font-size:14px}
+.badge{display:inline-block;padding:2px 10px;border-radius:10px;font-size:12px;font-weight:700;background:#ff6b9d;color:#111111;border:3px solid #111;}
+.badge.pass{background:#bbf7d0;color:#14532d}.badge.fail{background:#fecaca;color:#7f1d1d}
+h2{margin:26px 0 12px;font-size:21px;font-family:"Segoe UI",system-ui,Arial,sans-serif;}h2:first-child{margin-top:0}
+button,.btn{background:#ffd23f;color:#111;border:3px solid #111;border-radius:10px;padding:9px 16px;font-size:14px;cursor:pointer;font-family:inherit;box-shadow:3px 3px 0 #111;}
+button:hover{filter:brightness(1.07)}button.secondary{background:#a7f3d0;color:#111111}button.danger{background:#dc2626;color:#fff}
+button:disabled{opacity:.45;cursor:not-allowed}
+input,select{padding:9px 12px;border:3px solid #111;border-radius:10px;font-size:14px;font-family:inherit;width:100%;background:#ffffff;color:#111111}
+input[type=radio]{width:auto}
+input:focus,select:focus{outline:3px solid #ff6b9d;outline-offset:1px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 4px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.error{color:#dc2626;font-size:13px;margin-top:4px;font-weight:600}.ok{color:#16a34a}
+.notice{padding:10px 14px;border-radius:12px;margin:12px 0;font-size:14px;border:3px solid #111;}
+.notice.error{background:#fee2e2;color:#7f1d1d}.notice.info{background:#a7f3d0;color:#111111}.notice.success{background:#dcfce7;color:#14532d}
+table{width:100%;border-collapse:collapse;background:#ffffff;border-radius:12px;overflow:hidden;border:3px solid #111;}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #111111;font-size:14px}th{background:#ffd23f;color:#111;}
+pre.log{background:#111111;color:#ffffff;padding:12px;border-radius:12px;font-size:13px;min-height:60px;white-space:pre-wrap}
+.muted{color:#444444}.big{font-size:42px;font-weight:800;margin:4px 0;font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.fade{animation:fade .35s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+code{background:#a7f3d0;padding:1px 6px;border-radius:4px}
+header.site{box-shadow:6px 6px 0 #111}button:active{transform:translate(3px,3px);box-shadow:none}button.secondary{background:#a7f3d0}h2{font-weight:900}nav.menu a.active{background:#ffd23f;color:#111;border:3px solid #111}nav.menu a{border:3px solid transparent}.badge{box-shadow:2px 2px 0 #111}
+
+/* links inside tables take the text colour so they stay readable on every theme */
+td a { color: inherit; font-weight: 600; }
