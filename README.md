@@ -17,7 +17,7 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 01 | [Day-01-Spring-REST](Day-01-Spring-REST) | Spring REST API fundamentals | Done |
 | 02 | [Day-02-Spring-Data-JPA](Day-02-Spring-Data-JPA) | JPA and MySQL | Done |
 | 03 | [Day-03-JPA-Advanced](Day-03-JPA-Advanced) | Pagination, relationships, JPQL | Done |
-| 04 | Day-04-Exception-Handling | Exceptions and validation | Planned |
+| 04 | [Day-04-Exception-Handling](Day-04-Exception-Handling) | Exceptions and validation | Done |
 | 05 | Day-05-Spring-Testing | JUnit, Mockito, MockMvc | Planned |
 | 06 | Day-06-OpenAPI | Swagger documentation | Planned |
 | 07-13 | Microservices days | Eureka, Gateway, Resilience4J, Kafka, GenAI | Planned |
