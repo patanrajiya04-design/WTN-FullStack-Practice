@@ -27,7 +27,16 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 11 | [Day-11-Resilience4J-Circuit-Breaker](Day-11-Resilience4J-Circuit-Breaker) | Circuit breaker | Done |
 | 12 | [Day-12-Kafka-Event-Driven](Day-12-Kafka-Event-Driven) | Kafka | Done |
 | 13 | [Day-13-GenAI-and-Backend-Evaluation](Day-13-GenAI-and-Backend-Evaluation) | GenAI and backend mini-project | Done |
-| 14-22 | React days | Components to API integration | Planned |
+| 14 | [Day-14-React-Intro-and-Setup](Day-14-React-Intro-and-Setup) | Node, Vite, file tour, Welcome component | Done |
+| 15 | [Day-15-React-Components](Day-15-React-Components) | Header, Footer, StudentList, StudentDetails, StudentCard | Done |
+| 16 | [Day-16-React-Props-and-State](Day-16-React-Props-and-State) | props, useState, counter, marks calculator, search | Done |
+| 17 | [Day-17-React-Events-Refs-Lifecycle](Day-17-React-Events-Refs-Lifecycle) | events, useRef, class lifecycle vs useEffect | Done |
+| 18 | [Day-18-React-Forms](Day-18-React-Forms) | controlled/uncontrolled forms, validation | Done |
+| 19 | [Day-19-HOC-and-Render-Props](Day-19-HOC-and-Render-Props) | withLogger HOC, render props | Done |
+| 20 | [Day-20-Context-API-and-Router](Day-20-Context-API-and-Router) | Router, Context, auth, protected route | Done |
+| 21 | [Day-21-Routing-Transitions-and-NodeJS](Day-21-Routing-Transitions-and-NodeJS) | nested/dynamic routes, Node.js | Done |
+| 22 | [Day-22-React-Backend-Integration](Day-22-React-Backend-Integration) | Spring Boot integration, mini-project | Done |
+| 23 | [Day-23-React-Evaluation-Preparation](Day-23-React-Evaluation-Preparation) | Revision, demo script, question bank | Done |
 | 24-33 | TypeScript and Angular days | TypeScript to Angular Material | Planned |
 | Capstone | Capstone-Project | Full-stack microservices app with JWT | Planned |
 
@@ -38,7 +47,7 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | JDK | 17+ | All Spring Boot days |
 | MySQL Server + Workbench | 8.x | Day 02 onwards |
 | Postman | any | Testing APIs |
-| Node.js | 20+ | React and Angular days |
+| Node.js | 22.12+ | React and Angular days |
 | Git | any | Getting the code |
 
 Every Spring project includes the Maven wrapper (`mvnw`, `mvnw.cmd`), so Maven itself is not needed. Open the README inside a day's folder for exact steps.
