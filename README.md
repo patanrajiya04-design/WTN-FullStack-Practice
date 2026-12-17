@@ -37,7 +37,16 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 21 | [Day-21-Routing-Transitions-and-NodeJS](Day-21-Routing-Transitions-and-NodeJS) | nested/dynamic routes, Node.js | Done |
 | 22 | [Day-22-React-Backend-Integration](Day-22-React-Backend-Integration) | Spring Boot integration, mini-project | Done |
 | 23 | [Day-23-React-Evaluation-Preparation](Day-23-React-Evaluation-Preparation) | Revision, demo script, question bank | Done |
-| 24-33 | TypeScript and Angular days | TypeScript to Angular Material | Planned |
+| 24 | [Day-24-TypeScript](Day-24-TypeScript) | TypeScript fundamentals | Done |
+| 25 | [Day-25-Angular-CLI](Day-25-Angular-CLI) | Angular CLI, first components | Done |
+| 26 | [Day-26-Angular-Components-Data-Binding](Day-26-Angular-Components-Data-Binding) | Data binding | Done |
+| 27 | [Day-27-Angular-Directives-and-Pipes](Day-27-Angular-Directives-and-Pipes) | Directives and pipes | Done |
+| 28 | [Day-28-Angular-Component-Communication](Day-28-Angular-Component-Communication) | @Input and @Output | Done |
+| 29 | [Day-29-Angular-Lifecycle](Day-29-Angular-Lifecycle) | Lifecycle hooks | Done |
+| 30 | [Day-30-Angular-Services-DI](Day-30-Angular-Services-DI) | Services and dependency injection | Done |
+| 31 | [Day-31-Angular-Routing-REST](Day-31-Angular-Routing-REST) | Routing and REST integration | Done |
+| 32 | [Day-32-Angular-Forms](Day-32-Angular-Forms) | Template-driven and reactive forms | Done |
+| 33 | [Day-33-Angular-Material-Mini-Project](Day-33-Angular-Material-Mini-Project) | Angular Material mini-project | Done |
 | Capstone | Capstone-Project | Full-stack microservices app with JWT | Planned |
 
 ## Tools you need (install once)
