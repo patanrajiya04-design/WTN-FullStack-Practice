@@ -20,7 +20,13 @@ Each `Day-XX` folder is a standalone project with its own `src/`, `screenshots/`
 | 04 | [Day-04-Exception-Handling](Day-04-Exception-Handling) | Exceptions and validation | Done |
 | 05 | [Day-05-Spring-Testing](Day-05-Spring-Testing) | JUnit, Mockito, MockMvc | Done |
 | 06 | [Day-06-OpenAPI](Day-06-OpenAPI) | Swagger documentation | Done |
-| 07-13 | Microservices days | Eureka, Gateway, Resilience4J, Kafka, GenAI | Planned |
+| 07 | [Day-07-Intro-to-Microservices](Day-07-Intro-to-Microservices) | Monolith, dependencies, architecture | Done |
+| 08 | [Day-08-Convert-Monolith-to-Microservices](Day-08-Convert-Monolith-to-Microservices) | Three independent services | Done |
+| 09 | [Day-09-Eureka-and-Feign](Day-09-Eureka-and-Feign) | Eureka, OpenFeign, LoadBalancer | Done |
+| 10 | [Day-10-Spring-Cloud-Gateway](Day-10-Spring-Cloud-Gateway) | API Gateway | Done |
+| 11 | [Day-11-Resilience4J-Circuit-Breaker](Day-11-Resilience4J-Circuit-Breaker) | Circuit breaker | Done |
+| 12 | [Day-12-Kafka-Event-Driven](Day-12-Kafka-Event-Driven) | Kafka | Done |
+| 13 | Day-13-GenAI-Evaluation | GenAI and backend evaluation | Planned |
 | 14-22 | React days | Components to API integration | Planned |
 | 24-33 | TypeScript and Angular days | TypeScript to Angular Material | Planned |
 | Capstone | Capstone-Project | Full-stack microservices app with JWT | Planned |
